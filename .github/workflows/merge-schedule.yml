@@ -1,13 +1,17 @@
 # Scheduled merge of pull requests (free alternative to pr-scheduler)
 # Usage: append a line to the PR description, e.g.
-#   /schedule 2026-08-06T02:50:00+03:00   # merge at 02:50 GMT+3
+#   /schedule 2026-08-06T02:50:00+03:00   # merge at 02:50 GMT+3 (explicit offset required)
 #   /schedule 2026-08-05T23:50:00.000Z    # UTC equivalent (02:50 GMT+3 = 23:50 UTC previous day)
-#   /schedule 2026-08-06                  # merge at the first cron run of that day
+#   /schedule 2026-08-06                  # merge at 00:00 UTC of that day
 #
 # Notes:
-# - The date must carry a timezone offset (+03:00 / Z); a bare time is parsed as UTC.
-# - Use ISO format YYYY-MM-DD. pr-scheduler's MM/DD/YYYY is misread (5/8 = May 8).
-# - time_zone only affects the "is it due yet" check and messages, not date parsing.
+# - Keep time_zone: UTC! gr2m/merge-schedule-action@v2 compares
+#   `new Date(scheduledDate) < new Date(new Date().toLocaleString("en-US", { timeZone }))`.
+#   On UTC runners, a non-UTC time_zone shifts `now` by that offset, causing
+#   offset-qualified ISO strings (like +03:00) to merge early by that offset.
+# - With time_zone: UTC and an explicit offset in /schedule (+03:00 / Z), merges fire at the exact scheduled instant.
+# - Uses PUBLIC_REPO_TOKEN (falling back to GITHUB_TOKEN) so merge commits natively trigger
+#   on: push workflows (sync2gitee, sync2gitlab, pack.yml).
 # Reschedule: edit the PR description. Cancel: remove the /schedule line.
 
 name: Merge Schedule
@@ -25,37 +29,16 @@ on:
 permissions:
   contents: write
   pull-requests: write
-  actions: write
 
 jobs:
   merge-schedule:
     runs-on: ubuntu-latest
     steps:
-      - name: Record main head SHA before merge
-        id: main-before
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          echo "sha=$(gh api repos/${{ github.repository }}/git/ref/heads/main --jq '.object.sha')" >> "$GITHUB_OUTPUT"
-
       - uses: gr2m/merge-schedule-action@v2
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.PUBLIC_REPO_TOKEN || secrets.GITHUB_TOKEN }}
         with:
           merge_method: merge               # merge | squash | rebase
-          time_zone: Etc/GMT-3              # GMT+3 (e.g. Europe/Moscow; does not affect date parsing)
+          time_zone: UTC                    # MUST stay UTC when /schedule uses explicit ISO offsets (+03:00 / Z)
           require_statuses_success: 'true'  # merge only when all checks pass; otherwise skip and retry next run
           automerge_fail_label: automerge-fail # label applied on merge failure; remove it to retry
-
-      - name: Dispatch mirror sync if a merge happened
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          sha_now=$(gh api repos/${{ github.repository }}/git/ref/heads/main --jq '.object.sha')
-          if [ "$sha_now" != "${{ steps.main-before.outputs.sha }}" ]; then
-            echo "main moved to $sha_now, dispatching mirror sync"
-            gh workflow run sync2gitee.yml --ref main
-            gh workflow run sync2gitlab.yml --ref main
-          else
-            echo "No merge performed, nothing to dispatch"
-          fi
