@@ -174,6 +174,8 @@
 | 繁體中文 | [仓库地址](https://github.com/LocalizedKorabli/Korabli-L10n-CHT) | [仓库地址](https://github.com/LocalizedKorabli/Korabli-L10n-CHT-PublicTest) |
 | English | [仓库地址](https://github.com/LocalizedKorabli/Korabli-LESTA-I18N) | [仓库地址](https://github.com/LocalizedKorabli/Korabli-LESTA-I18N-PublicTest) |
 | 日本語 | [仓库地址](https://github.com/LocalizedKorabli/Korabli-I18n-JA) | [仓库地址](https://github.com/LocalizedKorabli/Korabli-I18n-JA-PT) |
+| Deutsch | [仓库地址](https://github.com/LocalizedKorabli/Korabli-I18n-DE) | [仓库地址](https://github.com/LocalizedKorabli/Korabli-I18n-DE-PT) |
+| Español | [仓库地址](https://github.com/LocalizedKorabli/Korabli-I18n-ES) | [仓库地址](https://github.com/LocalizedKorabli/Korabli-I18n-ES-PT) |
 
 ## 相关链接
 
