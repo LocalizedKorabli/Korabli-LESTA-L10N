@@ -5170,6 +5170,9 @@ msgstr "机库外板"
 msgid "IDS_AC_DUAL_SSC_ST_INCLIN"
 msgstr "斜面"
 
+msgid "IDS_AC_DUAL_SSC_ST_SIDE"
+msgstr "舱壁"
+
 msgid "IDS_AC_DUAL_SSC_ST_TRANS"
 msgstr "横向围板"
 
@@ -5199,6 +5202,12 @@ msgstr "机库外板"
 
 msgid "IDS_AC_SSC_INCLIN"
 msgstr "斜面"
+
+msgid "IDS_AC_SSC_SGBARBETTE"
+msgstr "副炮塔炮垛装甲"
+
+msgid "IDS_AC_SSC_SGTOP"
+msgstr "副炮塔炮垛装甲"
 
 msgid "IDS_ADD"
 msgstr "添加"
@@ -5696,6 +5705,12 @@ msgstr "空袭"
 msgid "IDS_AIR_SUPPORT_CALL_FIGHTER"
 msgstr "等待您的截击机就位"
 
+msgid "IDS_AIR_SUPPORT_CALL_PATROL_DIVE"
+msgstr "等待您的哨戒轰炸机就位"
+
+msgid "IDS_AIR_SUPPORT_CALL_PATROL_FIGHTER"
+msgstr "等待您的哨戒攻击机就位"
+
 msgid "IDS_AIR_SUPPORT_CALL_SCOUT"
 msgstr "等待您的校射侦察机就位"
 
@@ -5705,6 +5720,9 @@ msgstr "等待您的烟幕施放机就位"
 msgid "IDS_AIR_SUPPORT_CALL_SPY"
 msgstr "等待您的情报侦察机就位"
 
+msgid "IDS_AIR_SUPPORT_FIGHTERS_AVAILABLE"
+msgstr "可使用截击机"
+
 msgid "IDS_AIR_SUPPORT_HE_AVAILABLE"
 msgstr "可使用高爆炸弹空袭"
 
@@ -5713,6 +5731,12 @@ msgstr "可用序列"
 
 msgid "IDS_AIR_SUPPORT_INFO_PANEL_CHARGE_TIME"
 msgstr "装填时间"
+
+msgid "IDS_AIR_SUPPORT_PATROL_BOMBERS_AVAILABLE"
+msgstr "可使用哨戒轰炸机"
+
+msgid "IDS_AIR_SUPPORT_PATROL_FIGHTERS_AVAILABLE"
+msgstr "可使用哨戒攻击机"
 
 msgid "IDS_AIR_SUPPORT_SCOUT_AVAILABLE"
 msgstr "可使用伴航校射侦察机"
@@ -6164,8 +6188,26 @@ msgstr "寒冰鱼雷"
 msgid "IDS_AMMUNITION"
 msgstr "弹药"
 
-msgid "IDS_AMMUNITION_AIR_SUPPORT"
+msgid "IDS_AMMUNITION_AIR_SUPPORT_DAMAGE"
 msgstr "空袭"
+
+msgid "IDS_AMMUNITION_AIR_SUPPORT_FIGHTER"
+msgstr "支援中队"
+
+msgid "IDS_AMMUNITION_AIR_SUPPORT_PATROL_DIVE"
+msgstr "哨戒中队"
+
+msgid "IDS_AMMUNITION_AIR_SUPPORT_PATROL_FIGHTER"
+msgstr "哨戒中队"
+
+msgid "IDS_AMMUNITION_AIR_SUPPORT_SCOUT"
+msgstr "支援中队"
+
+msgid "IDS_AMMUNITION_AIR_SUPPORT_SMOKE"
+msgstr "支援中队"
+
+msgid "IDS_AMMUNITION_AIR_SUPPORT_SPY"
+msgstr "支援中队"
 
 msgid "IDS_AMMUNITION_AND_CONSUMABLES"
 msgstr "弹药与消耗品"
@@ -7049,6 +7091,9 @@ msgstr "非对称作战"
 
 msgid "IDS_ASYMM_COOP_SPECIAL"
 msgstr "非对称作战"
+
+msgid "IDS_AS_HERANGE_BONUS_CHANGED"
+msgstr "高爆炸弹空袭距离已延伸"
 
 msgid "IDS_ATBA_EFFICIENCY_HIGH"
 msgstr "副炮打击效率较高"
@@ -8267,7 +8312,7 @@ msgid "IDS_BATTLEPASS_ONBOARDING_BUTTON_MAIN"
 msgstr "开始"
 
 msgid "IDS_BATTLEPASS_ONBOARDING_BUTTON_NEXT"
-msgstr "下一个"
+msgstr "下一步"
 
 msgid "IDS_BATTLEPASS_ONBOARDING_TEXT_0"
 msgstr "您在战斗通行证活动期间可以通过完成任务获得点数来推进进度条。"
@@ -8748,7 +8793,7 @@ msgid "IDS_BATTLE_FINISHED"
 msgstr "战斗结束"
 
 msgid "IDS_BATTLE_FOUND_INSTANTLY"
-msgstr "已找到对局"
+msgstr "对局已找到"
 
 msgid "IDS_BATTLE_FOUND_TIME"
 msgstr "战斗匹配用时"
@@ -8807,21 +8852,6 @@ msgstr "战斗结果"
 
 msgid "IDS_BATTLE_RESULTS_NOTIFICATION_TEXT_FOR_SPECTATORS"
 msgstr "您作为观察者的战斗结果。"
-
-msgid "IDS_BATTLE_RESULT_BLOCK_HEADER_HW2020"
-msgstr "您的得分"
-
-msgid "IDS_BATTLE_RESULT_DESCRIPTION_HW2020"
-msgstr "您的战斗已经结束。您可以前往港口，立刻进入新的战斗。当前所选战舰仍将可用。"
-
-msgid "IDS_BATTLE_RESULT_HW2020_HEADER_BAD"
-msgstr "再接再厉！"
-
-msgid "IDS_BATTLE_RESULT_HW2020_HEADER_MATCH"
-msgstr "您成功了！"
-
-msgid "IDS_BATTLE_RESULT_HW2020_HEADER_PORTAL"
-msgstr "您成功了！"
 
 msgid "IDS_BATTLE_ROYALE"
 msgstr "野蛮之战"
@@ -8882,6 +8912,9 @@ msgstr "炸弹溅射"
 
 msgid "IDS_BATTLE_STATS_AIRPLANES_MAIN_SQUAD"
 msgstr "飞机"
+
+msgid "IDS_BATTLE_STATS_AIRPLANES_PATROL_AIRSUP"
+msgstr "哨戒飞机"
 
 msgid "IDS_BATTLE_STATS_AIRPLANES_TORPEDOES_HITS"
 msgstr "鱼雷命中"
@@ -9031,7 +9064,7 @@ msgid "IDS_BATTLE_STATS_BATTLE_TIME_HINT"
 msgstr "战斗持续时间"
 
 msgid "IDS_BATTLE_STATS_BEST_PLAYERS"
-msgstr "最佳玩家"
+msgstr "MVP"
 
 msgid "IDS_BATTLE_STATS_BUILDING_DAMAGE_NOT_FOR_STATS"
 msgstr "对陆上设施造成的伤害不会纳入战斗总结界面的统计"
@@ -9702,18 +9735,6 @@ msgstr "进攻时间"
 msgid "IDS_BATTLE_TASK_TEXT_HEADER_OP_02_02_MAIN_TASK_PART_2"
 msgstr "确保机场不被摧毁"
 
-msgid "IDS_BATTLE_TASK_TEXT_HEADER_PORTAL"
-msgstr "传送门开启于："
-
-msgid "IDS_BATTLE_TASK_TEXT_HEADER_PORTAL_ON"
-msgstr "传送门已开启"
-
-msgid "IDS_BATTLE_TASK_TEXT_HEADER_PREPARE_TO_ARENA"
-msgstr "准备传送八角之域！"
-
-msgid "IDS_BATTLE_TASK_TEXT_HEADER_PREPARE_TO_ARENA_SPECTATOR"
-msgstr "存活的战舰将被传送至八角之域"
-
 msgid "IDS_BATTLE_TASK_TEXT_HEADER_WAY01_START"
 msgstr "Alpha舰团抵达"
 
@@ -10167,7 +10188,7 @@ msgid "IDS_BELT"
 msgstr "装甲带"
 
 msgid "IDS_BEST_PLAYER_STAT"
-msgstr "最佳玩家"
+msgstr "MVP"
 
 msgid "IDS_BEST_RANK"
 msgstr "最高排名"
@@ -10192,6 +10213,171 @@ msgstr "燃料"
 
 msgid "IDS_BETA_MISSILE_HEIGHT_INDICATOR"
 msgstr "高度"
+
+msgid "IDS_BETTING_BATTLES_LEFT_COLON"
+msgstr "本次尝试剩余战斗数："
+
+msgid "IDS_BETTING_BATTLES_PER_TRY_COLON"
+msgstr "每次尝试的战斗数：%(_amount)s"
+
+msgid "IDS_BETTING_BUTTON_ACTIVATE"
+msgstr "接受挑战"
+
+msgid "IDS_BETTING_BUTTON_ACTIVATE_WARNING_MAX_BET_LIMIT"
+msgstr "您接受的挑战数量已达上限。"
+
+msgid "IDS_BETTING_BUTTON_ACTIVATE_WARNING_SAME_BET"
+msgstr "您不能接受相同的挑战。"
+
+msgid "IDS_BETTING_BUTTON_PURCHASE"
+msgstr "购买"
+
+msgid "IDS_BETTING_BUTTON_PURCHASE_DEFICIT"
+msgstr "缺少"
+
+msgid "IDS_BETTING_COMMON_TITLE"
+msgstr "挑战"
+
+msgid "IDS_BETTING_CONDITIONS_TOOLTIP_DESCRIPTION"
+msgstr "在作战任务界面接受挑战，达成条件即可获得奖励。"
+
+msgid "IDS_BETTING_CONDITIONS_TOOLTIP_HEADER"
+msgstr "使用方法"
+
+msgid "IDS_BETTING_DEACTIVATE_DESCRIPTION"
+msgstr ""
+"结束已开始的挑战后，其进度也将丢失。\n"
+"要结束挑战吗？"
+
+msgid "IDS_BETTING_DESCRIPTION_TEXT"
+msgstr ""
+"满足挑战条件后，您将获得指定奖励。\n"
+"已接受的挑战将被自动移除。"
+
+msgid "IDS_BETTING_DESCRIPTION_TITLE"
+msgstr "接受挑战"
+
+msgid "IDS_BETTING_EMPTY_SLOT_FOR_TASK"
+msgstr "没有已接受的挑战"
+
+msgid "IDS_BETTING_IN_STOCK"
+msgstr "持有：%(_amount)s"
+
+msgid "IDS_BETTING_ITEM_TOOLTIP_MOUSE_INSTRUCTION"
+msgstr "挑战条件"
+
+msgid "IDS_BETTING_POSTBATTLE_NOT_APPLICABLE"
+msgstr "无法使用所选战舰在此战斗模式中完成"
+
+msgid "IDS_BETTING_POSTBATTLE_NOT_APPLICABLE_BATTLE_TYPE"
+msgstr "无法在此战斗模式中完成"
+
+msgid "IDS_BETTING_POSTBATTLE_NOT_APPLICABLE_SHIP"
+msgstr "无法使用所选战舰完成"
+
+msgid "IDS_BETTING_RARITY_COMMON"
+msgstr "普通"
+
+msgid "IDS_BETTING_RARITY_COMMON_TITLE_FULL"
+msgstr "普通挑战"
+
+msgid "IDS_BETTING_RARITY_ELITE"
+msgstr "精英"
+
+msgid "IDS_BETTING_RARITY_ELITE_TITLE_FULL"
+msgstr "精英挑战"
+
+msgid "IDS_BETTING_RARITY_LEGENDARY"
+msgstr "传奇"
+
+msgid "IDS_BETTING_RARITY_LEGENDARY_TITLE_FULL"
+msgstr "传奇挑战"
+
+msgid "IDS_BETTING_RARITY_RARE"
+msgstr "稀有"
+
+msgid "IDS_BETTING_RARITY_RARE_TITLE_FULL"
+msgstr "稀有挑战"
+
+msgid "IDS_BETTING_RARITY_UNCOMMON"
+msgstr "特殊"
+
+msgid "IDS_BETTING_RARITY_UNCOMMON_TITLE_FULL"
+msgstr "特殊挑战"
+
+msgid "IDS_BETTING_REWARDS_LIST_TITLE"
+msgstr "达成奖励"
+
+msgid "IDS_BETTING_REWARDS_TOOLTIP_HEADER"
+msgstr "挑战达成奖励"
+
+msgid "IDS_BETTING_RULES_BUTTON"
+msgstr "规则"
+
+msgid "IDS_BETTING_SKIP_DESCRIPTION"
+msgstr ""
+"您当前的挑战进度将被重置。\n"
+"要结束本次尝试吗？"
+
+msgid "IDS_BETTING_TASK_EXPLAIN_TOOLTIP"
+msgstr "选择您想接受的挑战。挑战的稀有度、完成条件和奖励构成各不相同。您可以同时接受多个挑战。"
+
+msgid "IDS_BETTING_TASK_IN_PROGRESS"
+msgstr "进行中"
+
+msgid "IDS_BETTING_TRIES"
+msgstr "尝试次数：%(_amount)s"
+
+msgid "IDS_BETTING_TRIES_BUTTON_PAUSE"
+msgstr "暂停"
+
+msgid "IDS_BETTING_TRIES_BUTTON_RESUME"
+msgstr "恢复"
+
+msgid "IDS_BETTING_TRIES_BUTTON_SKIP"
+msgstr "结束尝试"
+
+msgid "IDS_BETTING_TRIES_LEFT_COLON"
+msgstr "尝试数："
+
+msgid "IDS_BETTING_TRIES_STATUS_PAUSE"
+msgstr "已暂停"
+
+msgid "IDS_BETTING_TRIES_STATUS_UNAVAILABLE"
+msgstr "无法在此战斗中完成"
+
+msgid "IDS_BETTING_TRY_FINISHED"
+msgstr "尝试已完成"
+
+msgid "IDS_BETTING_TYPE_PCOJ001_WINSTREAK_COMMON"
+msgstr "胜利I"
+
+msgid "IDS_BETTING_TYPE_PCOJ002_WINSTREAK_COMMON2"
+msgstr "胜利II"
+
+msgid "IDS_BETTING_TYPE_PCOJ003_SHIPSDESTROYED_COMMON"
+msgstr "摧毁I"
+
+msgid "IDS_BETTING_TYPE_PCOJ004_SHIPSDESTROYED_COMMON2"
+msgstr "摧毁II"
+
+msgid "IDS_BETTING_TYPE_PCOJ005_BASEXP_UNCOMMON"
+msgstr "基础经验I"
+
+msgid "IDS_BETTING_TYPE_PCOJ006_BASEXP_UNCOMMON2"
+msgstr "基础经验II"
+
+msgid "IDS_BETTING_TYPE_PCOJ007_ACHIEVEMENTS_UNCOMMON"
+msgstr "成就I"
+
+msgid "IDS_BETTING_TYPE_PCOJ008_ACHIEVEMENTS_UNCOMMON2"
+msgstr "成就II"
+
+msgid "IDS_BETTING_TYPE_PCOJ009_TEAMPOSITION_RARE"
+msgstr "排名I"
+
+msgid "IDS_BETTING_TYPE_PCOJ010_TEAMPOSITION_RARE2"
+msgstr "排名II"
 
 msgid "IDS_BIP_SESSION_PREMIUM_EVENT_START"
 msgstr "加值账号周期开始"
@@ -10226,10 +10412,16 @@ msgstr "轰炸机"
 msgid "IDS_BOMBER_AIRSUP"
 msgstr "空袭：轰炸机"
 
+msgid "IDS_BOMBER_PATROL_AIRSUP"
+msgstr "哨戒轰炸机"
+
 msgid "IDS_BOMBS"
 msgstr "炸弹"
 
 msgid "IDS_BOMBS_AIRSUP"
+msgstr "炸弹"
+
+msgid "IDS_BOMBS_PATROL_AIRSUP"
 msgstr "炸弹"
 
 msgid "IDS_BOMBS_RELEASED"
@@ -10764,6 +10956,9 @@ msgstr "将于%(date)s结束"
 msgid "IDS_CAMPAIGN"
 msgstr "战役"
 
+msgid "IDS_CAMPAIGNS_TASKS"
+msgstr "战役"
+
 msgid "IDS_CAMPAIGNS_TITLE"
 msgstr "战役"
 
@@ -11157,6 +11352,9 @@ msgstr "飞机投弹命中次数和造成的伤害"
 msgid "IDS_CAUSED_AIRPLANES_HINT_AIRSUP"
 msgstr "炸弹命中次数和造成的伤害"
 
+msgid "IDS_CAUSED_AIRPLANES_HINT_PATROL_AIRSUP"
+msgstr "哨戒中队投弹命中次数和造成的伤害"
+
 msgid "IDS_CAUSED_AMMO_AP_HINT"
 msgstr "穿甲弹命中次数和造成的伤害"
 
@@ -11188,6 +11386,9 @@ msgid "IDS_CAUSED_BOMBS_AIRSUP_HINT"
 msgstr "炸弹命中次数和造成的伤害"
 
 msgid "IDS_CAUSED_BOMBS_HINT"
+msgstr "炸弹命中次数和造成的伤害"
+
+msgid "IDS_CAUSED_BOMBS_PATROL_AIRSUP_HINT"
 msgstr "炸弹命中次数和造成的伤害"
 
 msgid "IDS_CAUSED_BOMBS_RELEASED_HINT"
@@ -11266,6 +11467,9 @@ msgid "IDS_CAUSED_ROCKETS_AIRSUP_HINT"
 msgstr "火箭弹命中次数和造成的伤害"
 
 msgid "IDS_CAUSED_ROCKETS_HINT"
+msgstr "火箭弹命中次数和造成的伤害"
+
+msgid "IDS_CAUSED_ROCKETS_PATROL_AIRSUP_HINT"
 msgstr "火箭弹命中次数和造成的伤害"
 
 msgid "IDS_CAUSED_ROCKETS_RELEASED_HINT"
@@ -12451,9 +12655,6 @@ msgstr "团队战"
 
 msgid "IDS_CMD_GAME_MENU_HOTKEY"
 msgstr "按下Esc键以打开主菜单"
-
-msgid "IDS_CMD_HIDE_OR_SHOW_BATTLE_RESULTS_HW2020"
-msgstr "隐藏/显示"
 
 msgid "IDS_CMD_QUICK_AYE_AYE_MESSAGE"
 msgstr "收到！"
@@ -14604,7 +14805,7 @@ msgid "IDS_CONSUME_FIGHTER"
 msgstr "战斗机"
 
 msgid "IDS_CONSUME_FIGHTERS"
-msgstr "战斗机"
+msgstr "战斗机和截击机"
 
 msgid "IDS_CONSUME_SCOUT"
 msgstr "校射侦察机"
@@ -22165,30 +22366,28 @@ msgid "IDS_CURRENCY_EVENTUM_2_STATUS"
 msgstr "“魔法新年”活动临时资源。27.2版本发布后，代币将被清空且不予补偿。"
 
 msgid "IDS_CURRENCY_EVENTUM_3"
-msgstr "赛博代币"
+msgstr "欧洲代币"
 
 msgid "IDS_CURRENCY_EVENTUM_3_GET_DESCRIPTION"
-msgstr "在26.11版本的有限时间内从兵工厂的组合包中获得。"
+msgstr "通过完成作战任务，以及从兵工厂的组合包中获得。"
 
 msgid "IDS_CURRENCY_EVENTUM_3_SPEND_DESCRIPTION"
-msgstr ""
-"用于在26.11版本期间的有限时间内购买连续礼包链（其中包含“赛博宝匣”加值补给箱和附带永久涂装“基捷日城”的X级战列舰赛博光荣）、指挥官赛博斯拉夫和米洛斯拉娃，以及其他物品。"
+msgstr "用于兑换兵工厂内的各类资源。"
 
 msgid "IDS_CURRENCY_EVENTUM_3_STATUS"
-msgstr "“赛博斯拉夫”活动的临时资源。随版本26.12更新，代币将被清空且不予补偿。"
+msgstr "临时资源"
 
 msgid "IDS_CURRENCY_EVENTUM_4"
-msgstr "古罗斯代币"
+msgstr "红色信封"
 
 msgid "IDS_CURRENCY_EVENTUM_4_GET_DESCRIPTION"
-msgstr "通过在26.10版本结束前完成限时作战任务获取，以及从兵工厂组合包中获取。"
+msgstr " "
 
 msgid "IDS_CURRENCY_EVENTUM_4_SPEND_DESCRIPTION"
-msgstr ""
-"用于在26.10版本活动期间兑换：包含VIII级新巡洋舰奥尔加女大公及其永久涂装“大公亲征”和纪念旗帜的礼包、“盒子”补给箱，以及其他物品。"
+msgstr " "
 
 msgid "IDS_CURRENCY_EVENTUM_4_STATUS"
-msgstr "临时资源。26.11版本发布后，代币将被清空且不予补偿。"
+msgstr "临时资源。27.4版本发布后，代币将被清空且不予补偿。"
 
 msgid "IDS_CURRENCY_EVENTUM_5"
 msgstr "地图碎片"
@@ -22432,9 +22631,6 @@ msgstr "购买战舰订单"
 
 msgid "IDS_CURRENCY_SHIPCOIN_SPEND_DESCRIPTION"
 msgstr "可用于在科技树版块中获得任何相应等级的可研发战舰。"
-
-msgid "IDS_CURRENCY_SHIPCOMPONENT"
-msgstr "蓝图∣%(_shipName)s"
 
 msgid "IDS_CURRENCY_SHIPCOMPONENT_GET_DESCRIPTION"
 msgstr "通过参加活动获得，或使用维修材料兑换。"
@@ -23080,11 +23276,20 @@ msgstr "米宁和波扎尔斯基"
 msgid "IDS_DECAL_PCED055_NAME"
 msgstr "珍稀的红腹灰雀"
 
+msgid "IDS_DECAL_PCED056_NAME"
+msgstr "火羊年"
+
+msgid "IDS_DECAL_PCED057_NAME"
+msgstr "斯图尔湖怪物"
+
 msgid "IDS_DECAL_PCED058_NAME"
 msgstr "犯罪现场"
 
 msgid "IDS_DECAL_PCED059_NAME"
 msgstr "正义的大手"
+
+msgid "IDS_DECAL_PCED060_NAME"
+msgstr "巨魔"
 
 msgid "IDS_DECAL_PCED065_NAME"
 msgstr "红腹灰雀"
@@ -23132,10 +23337,10 @@ msgstr "评级"
 
 msgid "IDS_DECAL_PCED506_DESCRIPTION"
 msgstr ""
-"<p>计入您在该战舰上获得“最佳胜者”称号的战斗数。</p><p class=\"p_spacing\"> </p><p>最大值：9999。</p>"
+"<p>计入您在该战舰上获得“胜方MVP”称号的战斗数。</p><p class=\"p_spacing\"> </p><p>最大值：9999。</p>"
 
 msgid "IDS_DECAL_PCED506_NAME"
-msgstr "最佳胜者"
+msgstr "胜方MVP"
 
 msgid "IDS_DECAL_PCED507_DESCRIPTION"
 msgstr "驾驶该战舰的水平超过65%的玩家即可获得此贴花。"
@@ -24065,15 +24270,6 @@ msgstr "暂时不可用"
 msgid "IDS_DIGEST_CARD_MOCK_SUBHEADER"
 msgstr "请稍后再试"
 
-msgid "IDS_DIPLOMACY_ACCEPT_INVITE"
-msgstr "接受"
-
-msgid "IDS_DIPLOMACY_CANCEL_INVITE"
-msgstr "撤回"
-
-msgid "IDS_DIPLOMACY_DECLINE_INVITE"
-msgstr "拒绝"
-
 msgid "IDS_DIPLOMACY_FEEDBACK_REJECTED_MESSAGE_1"
 msgstr "等待回复"
 
@@ -24113,20 +24309,8 @@ msgstr "玩家拒绝了您的请求"
 msgid "IDS_DIPLOMACY_FEEDBACK_REJECTED_MESSAGE_9"
 msgstr "您是小队中唯一的玩家"
 
-msgid "IDS_DIPLOMACY_INVITE"
-msgstr "邀请加入小队"
-
-msgid "IDS_DIPLOMACY_LEAVE"
-msgstr "离开小队"
-
-msgid "IDS_DIPLOMACY_LOG_AWAIT_ANSWER"
-msgstr "等待%(playerName)s的回复。"
-
 msgid "IDS_DIPLOMACY_LOG_INVITE_ACCEPTED"
 msgstr "加入了小队"
-
-msgid "IDS_DIPLOMACY_LOG_REQUEST_AWAITS"
-msgstr "%(playerName)s邀请您加入小队。"
 
 msgid "IDS_DIPLOMACY_LOG_TEAM_MEMBER_QUIT"
 msgstr "离开了小队"
@@ -24385,16 +24569,22 @@ msgstr "港口"
 
 msgid "IDS_DOCK_AMMO_DESCRIPTION_AIRSUPPORT_DEPTHCHARGE"
 msgstr ""
-"<p>用深水炸弹对标记区域进行空中轰炸。</p><p class=\"p_spacing\"> "
-"</p><p>深水炸弹将在水中停留一段时间，于潜艇或其他目标附近引爆。有概率瘫痪配件，造成火灾、进水。较容易瘫痪敌方潜艇的声呐。可拆毁鱼雷与水雷，并对水面战舰造成轻微伤害。</p>"
+"<p>对标记区域进行深水炸弹轰炸。</p><p class=\"p_spacing\"> "
+"</p><p>深水炸弹会停留在水中，在潜艇或其他目标附近引爆。可对敌舰造成伤害，拆毁鱼雷与水雷。有概率瘫痪声呐和其他配件。</p>"
 
 msgid "IDS_DOCK_AMMO_DESCRIPTION_AIRSUPPORT_DEPTHCHARGE_AUTO"
 msgstr ""
 "<p>若潜艇暴露位置，将自动对潜在的潜艇位置空投深水炸弹。</p><p class=\"p_spacing\"> "
 "</p><p>深水炸弹将在水中停留一段时间，于潜艇或其他目标附近引爆。有概率瘫痪配件，造成火灾、进水。较容易瘫痪敌方潜艇的声呐。可拆毁鱼雷与水雷，并对水面战舰造成轻微伤害。</p>"
 
+msgid "IDS_DOCK_AMMO_DESCRIPTION_AIRSUPPORT_DIVE_PATROL_DIVE_HE"
+msgstr "<p>自动攻击指定区域内的敌舰，投下一组高爆炸弹。</p><p class=\"p_spacing\"> </p><p>无法侦察敌舰。</p>"
+
 msgid "IDS_DOCK_AMMO_DESCRIPTION_AIRSUPPORT_FIGHTER_FIGHTER"
-msgstr "自动攻击指定区域内的敌机。"
+msgstr "<p>自动攻击指定区域内的敌机。</p><p class=\"p_spacing\"> </p><p>无法侦察敌舰。</p>"
+
+msgid "IDS_DOCK_AMMO_DESCRIPTION_AIRSUPPORT_FIGHTER_PATROL_FIGHTER_HE"
+msgstr "<p>自动攻击指定区域内的敌舰，发射一组高爆火箭弹。</p><p class=\"p_spacing\"> </p><p>无法侦察敌舰。</p>"
 
 msgid "IDS_DOCK_AMMO_DESCRIPTION_AIRSUPPORT_HE"
 msgstr "<p>对标记区域空投高爆炸弹。</p><p class=\"p_spacing\"> </p><p>高爆炸弹有较高几率造成火灾或瘫痪配件。</p>"
@@ -24739,8 +24929,14 @@ msgstr ""
 msgid "IDS_DOCK_AMMO_TITLE_AIRSUPPORT_DEPTHCHARGE"
 msgstr "深水炸弹（DC）"
 
+msgid "IDS_DOCK_AMMO_TITLE_AIRSUPPORT_DIVE_PATROL_DIVE_HE"
+msgstr "哨戒轰炸机（HE）"
+
 msgid "IDS_DOCK_AMMO_TITLE_AIRSUPPORT_FIGHTER_FIGHTER"
 msgstr "截击机"
+
+msgid "IDS_DOCK_AMMO_TITLE_AIRSUPPORT_FIGHTER_PATROL_FIGHTER_HE"
+msgstr "哨戒攻击机（HE）"
 
 msgid "IDS_DOCK_AMMO_TITLE_AIRSUPPORT_HE"
 msgstr "高爆炸弹（HE）"
@@ -24971,7 +25167,7 @@ msgid "IDS_DOCK_BANNER_CASUAL_CVC"
 msgstr "海军大战"
 
 msgid "IDS_DOCK_BANNER_DIGEST"
-msgstr "欢迎回来！"
+msgstr "摘要"
 
 msgid "IDS_DOCK_BANNER_KEY_TARGET"
 msgstr "赏金"
@@ -31759,8 +31955,41 @@ msgstr "精英指挥官经验可以分配给其他指挥官，或转换为全局
 msgid "IDS_EMAIL"
 msgstr "账号："
 
+msgid "IDS_EMOJIPACK_SET_TITLE"
+msgstr "表情包内容："
+
+msgid "IDS_EMOJIPACK_SUBTYPE"
+msgstr "表情包"
+
+msgid "IDS_EMOJIS_ALL_UNSELECT"
+msgstr "重置"
+
 msgid "IDS_EMOJI_COMPLAIN"
 msgstr "举报"
+
+msgid "IDS_EMOJI_EXIT_WITHOUT_SAVING"
+msgstr "不保存更改并继续吗？"
+
+msgid "IDS_EMOJI_PACK_SELECT"
+msgstr "添加到收藏"
+
+msgid "IDS_EMOJI_PCOP001_DESCRIPTION"
+msgstr "适用于任何战斗情况的通用表情包。"
+
+msgid "IDS_EMOJI_PCOP001_NAME"
+msgstr "标准"
+
+msgid "IDS_EMOJI_PCOP002_DESCRIPTION"
+msgstr "以庆祝农历新年为主题的表情包。"
+
+msgid "IDS_EMOJI_PCOP002_NAME"
+msgstr "农历新年"
+
+msgid "IDS_EMOJI_PCOP003_DESCRIPTION"
+msgstr "一套受节日氛围启发的标准表情包。"
+
+msgid "IDS_EMOJI_PCOP003_NAME"
+msgstr "新年"
 
 msgid "IDS_EMOJI_REACTIONS"
 msgstr "表情"
@@ -31768,44 +31997,161 @@ msgstr "表情"
 msgid "IDS_EMOJI_REPLAY_PLAYING"
 msgstr "您无法在回放中发送表情回应"
 
+msgid "IDS_EMOJI_SELECTOR_INFOTIP_ITEM"
+msgstr "表情回应"
+
+msgid "IDS_EMOJI_SELECTOR_INFOTIP_ITEM_TOOLTIP_DESCRIPTION"
+msgstr "您可以在战斗中发送给其他玩家的所有表情回应。"
+
+msgid "IDS_EMOJI_SELECTOR_INFOTIP_ITEM_TOOLTIP_HEADER"
+msgstr "表情回应"
+
+msgid "IDS_EMOJI_SELECTOR_INFOTIP_ITEM_TOOLTIP_MOUSE_INSTRUCTION"
+msgstr "前往“表情回应”界面"
+
 msgid "IDS_EMOJI_TIMEOUT"
 msgstr "已经超出表情回应的可发送时间"
+
+msgid "IDS_EMOJI_TOOLTIP_CATEGORY"
+msgstr "表情回应"
+
+msgid "IDS_EMOJI_TOOLTIP_DEFAULT_SELECT_STATUS"
+msgstr "在默认表情包中"
 
 msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP001_AFK"
 msgstr "挂机/暂离"
 
 msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP001_ANCHOR"
-msgstr " "
+msgstr "船锚"
 
 msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP001_CLOWN"
-msgstr " "
+msgstr "小丑"
 
 msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP001_CRAYFISH"
-msgstr " "
+msgstr "龙虾"
 
 msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP001_FIRE"
-msgstr " "
+msgstr "火焰"
 
 msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP001_FISHBONE"
-msgstr " "
+msgstr "鱼骨"
 
 msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP001_FLAG"
 msgstr "恶意干扰行为"
 
 msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP001_HANDSHAKE"
-msgstr " "
+msgstr "握手"
 
 msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP001_LIFEBUOY"
-msgstr " "
+msgstr "救生圈"
 
 msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP001_LIKE"
-msgstr " "
+msgstr "点赞"
 
 msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP001_RESPECT"
-msgstr " "
+msgstr "致敬"
 
 msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP001_TOXIC"
 msgstr "言语侮辱"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP002_DOG"
+msgstr "狗"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP002_DRAGON"
+msgstr "龙"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP002_GOAT"
+msgstr "羊"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP002_HORSE"
+msgstr "马"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP002_MONKEY"
+msgstr "猴"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP002_OX"
+msgstr "牛"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP002_PIG"
+msgstr "猪"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP002_RABBIT"
+msgstr "兔"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP002_RAT"
+msgstr "鼠"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP002_ROOSTER"
+msgstr "鸡"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP002_SNAKE"
+msgstr "蛇"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP002_TIGER"
+msgstr "虎"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP003_AFK"
+msgstr "挂机/暂离"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP003_ANCHOR"
+msgstr "船锚"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP003_CLOWN"
+msgstr "小丑"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP003_CRAYFISH"
+msgstr "龙虾"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP003_FIRE"
+msgstr "火焰"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP003_FISHBONE"
+msgstr "鱼骨"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP003_FLAG"
+msgstr "恶意干扰行为"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP003_HANDSHAKE"
+msgstr "握手"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP003_LIFEBUOY"
+msgstr "救生圈"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP003_LIKE"
+msgstr "点赞"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP003_RESPECT"
+msgstr "致敬"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP003_TOXIC"
+msgstr "言语侮辱"
+
+msgid "IDS_EMOJI_TOOLTIP_PACK_SELECT"
+msgstr "该表情包中的所有表情回应都已添加到收藏中"
+
+msgid "IDS_EMOJI_TOOLTIP_SELECT"
+msgstr "添加到收藏"
+
+msgid "IDS_EMOJI_TOOLTIP_SELECTED_STATUS"
+msgstr "已添加"
+
+msgid "IDS_EMOJI_TOOLTIP_SELECT_PACK"
+msgstr "将收藏中的所有表情替换为此表情包中的表情"
+
+msgid "IDS_EMOJI_TOOLTIP_SELECT_RANDOM"
+msgstr "随机挑选一组表情组成表情包"
+
+msgid "IDS_EMOJI_TOOLTIP_SELECT_WHEN_LIMIT"
+msgstr "您添加的表情数量已达上限"
+
+msgid "IDS_EMOJI_TOOLTIP_UNSELECT"
+msgstr "从收藏中移除"
+
+msgid "IDS_EMOJI_TOOLTIP_UNSELECT_ALL"
+msgstr "重置当前表情包"
+
+msgid "IDS_EMOJI_TOOLTIP_UNSELECT_LOCK"
+msgstr "表情包必须至少包含一个表情回应。"
 
 msgid "IDS_EMPTY_LOGIN"
 msgstr "请使用您的邮箱来登录。"
@@ -33217,9 +33563,6 @@ msgstr "队伍胜利的奖励"
 
 msgid "IDS_EVENT_PAST_PERIOD_WINNERS"
 msgstr "前一天的获胜者"
-
-msgid "IDS_EVENT_PORTAL_TEAM"
-msgstr "团队："
 
 msgid "IDS_EVENT_PROMO_CHOICE_CANCEL"
 msgstr "跳过"
@@ -35157,7 +35500,7 @@ msgid "IDS_FIGHTER"
 msgstr "攻击机"
 
 msgid "IDS_FIGHTER_AIRSUP"
-msgstr "空袭：战斗机"
+msgstr "航空编队：截击机"
 
 msgid "IDS_FIGHTER_ALT"
 msgstr "战术攻击机"
@@ -35167,6 +35510,9 @@ msgstr "攻击机（AP）"
 
 msgid "IDS_FIGHTER_HE"
 msgstr "攻击机（HE）"
+
+msgid "IDS_FIGHTER_PATROL_AIRSUP"
+msgstr "哨戒攻击机"
 
 msgid "IDS_FILL"
 msgstr "补满"
@@ -36461,6 +36807,12 @@ msgstr "Glühschwanz"
 msgid "IDS_GMAPDAMAGE_COEFF_CHANGED"
 msgstr "主炮穿甲弹伤害提升"
 
+msgid "IDS_GMDAMAGE_COEFF_CHANGED"
+msgstr "主炮炮弹伤害提升"
+
+msgid "IDS_GMDRUM_SHOT_DELAY_CHANGED"
+msgstr "连发射击的装填时间和连发间隔已缩短"
+
 msgid "IDS_GMIDEAL_RADIUS_CHANGED"
 msgstr "主炮炮弹最大误差已缩小"
 
@@ -36510,7 +36862,7 @@ msgid "IDS_GOTO_BASE"
 msgstr "前往海军基地"
 
 msgid "IDS_GOTO_EXTERIOR_CONFIGURATION"
-msgstr "到外观界面"
+msgstr "前往外观界面"
 
 msgid "IDS_GOTO_INVITATIONS"
 msgstr "显示"
@@ -38171,6 +38523,21 @@ msgstr "Hank Bailey"
 msgid "IDS_HANNOVER_CAP"
 msgstr "Walter Wittenberg"
 
+msgid "IDS_HARALD_LEGEND"
+msgstr "哈拉尔·哈德拉达"
+
+msgid "IDS_HARALD_LEGEND_DESC"
+msgstr ""
+"<p>哈拉尔三世·哈德拉达（1015–1066）——挪威国王、军事统帅和斯卡尔德诗人，奥斯陆的创始人。</p><p "
+"class=\"p_spacing\"> "
+"</p><p>15岁时，他与兄弟圣奥拉夫一起在斯蒂克莱斯塔德战役中争夺挪威王位。战败后，这位受伤的少年逃离了该国，并在智者雅罗斯拉夫大公的宫廷中寻求庇护。</p><p"
+" class=\"p_spacing\"> "
+"</p><p>在1030–1040年代，这位未来的统帅曾在瓦良格卫队——拜占庭皇帝麾下的一支精英雇佣部队——中服役，并参加了小亚细亚、西西里和保加利亚的远征与战斗。</p><p"
+" class=\"p_spacing\"> "
+"</p><p>在1040年代，哈拉尔娶了智者雅罗斯拉夫的女儿伊丽莎白，并返回挪威，成为其侄子好人马格努斯的共治国王，后者去世后成为唯一的国王。</p><p"
+" class=\"p_spacing\"> "
+"</p><p>1066年，国王试图征服英格兰。但挪威军队在斯坦福桥战役中被彻底击溃，哈拉尔·哈德拉达本人也中箭身亡。</p>"
+
 msgid "IDS_HARD_LEVEL_BOT_STATUS"
 msgstr "电脑（高级AI）"
 
@@ -38443,6 +38810,12 @@ msgstr "燃油系统受损"
 
 msgid "IDS_HELP_ON_OFF_AD_AND_HE"
 msgstr "启用/禁用副炮和防空炮"
+
+msgid "IDS_HELP_PATROL_DIVE_HE"
+msgstr "哨戒轰炸机（HE）"
+
+msgid "IDS_HELP_PATROL_FIGHTER_HE"
+msgstr "哨戒攻击机（HE）"
 
 msgid "IDS_HELP_PECULIARITIES_AIRCARRIER_1"
 msgstr "飞机"
@@ -39076,7 +39449,7 @@ msgid "IDS_HINT_CHECKBOX_FILTER_GROUP_DISABLE"
 msgstr "重置分组战舰"
 
 msgid "IDS_HINT_CHECKBOX_FILTER_GROUP_NOT_AVAILABLE"
-msgstr "您尚未将战舰添加到分组中"
+msgstr "该分组战舰不可用"
 
 msgid "IDS_HINT_CHECKBOX_FILTER_LEVEL"
 msgstr "显示%(level)s级战舰"
@@ -39280,7 +39653,7 @@ msgid "IDS_HINT_CHECKBOX_FILTER_SHIP_CLASS_NOT_AVAILABLE_ELITE"
 msgstr "您没有精英战舰"
 
 msgid "IDS_HINT_CHECKBOX_FILTER_SHIP_CLASS_NOT_AVAILABLE_NOT_ELITE"
-msgstr "您没有已获得精英状态的战舰"
+msgstr "您没有未获得精英状态的战舰"
 
 msgid "IDS_HINT_CHECKBOX_FILTER_SHIP_CLASS_NOT_AVAILABLE_PREMIUM"
 msgstr "您没有加值战舰"
@@ -39423,10 +39796,10 @@ msgid "IDS_HINT_GO_TO_RANDOM_BATTLE"
 msgstr "开始随机战斗"
 
 msgid "IDS_HINT_GO_TO_SSE_CHALLENGE"
-msgstr "进入挑战活动页面"
+msgstr "前往挑战活动页面"
 
 msgid "IDS_HINT_GO_TO_SSE_EVENT"
-msgstr "进入活动页面"
+msgstr "前往活动页面"
 
 msgid "IDS_HINT_GO_TO_SSE_PRIVATETASKSANDCHALLENGES"
 msgstr "前往个人作战任务界面"
@@ -39454,9 +39827,6 @@ msgstr "加入频道"
 
 msgid "IDS_HINT_LEFT_CLICK_FOR_FURTHER_INFO"
 msgstr "查看详细信息"
-
-msgid "IDS_HINT_LEFT_CLICK_FOR_SELECT_EVENT_TYPE"
-msgstr "选择战斗模式"
 
 msgid "IDS_HINT_LEFT_CLICK_TO_GET_DETAILED_SHIP_INFO"
 msgstr "查看战舰详细信息"
@@ -40657,6 +41027,15 @@ msgstr "禁用"
 
 msgid "IDS_IS_TURNED_ON"
 msgstr "启用"
+
+msgid "IDS_IS_WRONG_BATTLE_TYPE"
+msgstr "无法在此战斗模式中完成"
+
+msgid "IDS_IS_WRONG_SHIP"
+msgstr "无法使用所选战舰完成"
+
+msgid "IDS_IS_WRONG_SHIP_AND_BATTLE_TYPE"
+msgstr "无法使用所选战舰在此战斗模式中完成"
 
 msgid "IDS_ITALY"
 msgstr "意大利"
@@ -44459,7 +44838,7 @@ msgid "IDS_MILESTONE_FAKE_ORDER_NUMBERS"
 msgstr "Order: %(number)s"
 
 msgid "IDS_MILESTONE_LEADERBOARD_DESCR"
-msgstr "最佳玩家的阶段奖励"
+msgstr "阶段最佳玩家奖励"
 
 msgid "IDS_MILESTONE_LEADERBOARD_HEADER"
 msgstr "名人堂"
@@ -44994,6 +45373,27 @@ msgstr "战斗模式规则"
 msgid "IDS_MODAL_WINDOW_BATTLE_RULES_HEADER"
 msgstr "特点"
 
+msgid "IDS_MODAL_WINDOW_BETTING_RULES_HEADER"
+msgstr "规则"
+
+msgid "IDS_MODAL_WINDOW_BETTING_RULES_PARAGRAPH_1_HEADER"
+msgstr "挑战条件"
+
+msgid "IDS_MODAL_WINDOW_BETTING_RULES_PARAGRAPH_1_TEXT_1"
+msgstr "您可以在接受挑战之前先查看挑战条件。"
+
+msgid "IDS_MODAL_WINDOW_BETTING_RULES_PARAGRAPH_1_TEXT_2"
+msgstr "成功达成挑战的所有条件后，您将获得奖励。"
+
+msgid "IDS_MODAL_WINDOW_BETTING_RULES_PARAGRAPH_2_HEADER"
+msgstr "尝试"
+
+msgid "IDS_MODAL_WINDOW_BETTING_RULES_PARAGRAPH_2_TEXT_1"
+msgstr "您将有多次尝试完成该挑战的机会。不同尝试中获得的进度不会累计。已开始的尝试可随时结束。"
+
+msgid "IDS_MODAL_WINDOW_BETTING_RULES_PARAGRAPH_2_TEXT_2"
+msgstr "您可以暂停挑战。要继续完成该挑战，请点击“恢复”按钮。"
+
 msgid "IDS_MODAL_WINDOW_BRAWLBATTLE_RULES_HEADER"
 msgstr "对决"
 
@@ -45206,6 +45606,18 @@ msgstr "全部拆卸"
 
 msgid "IDS_MODAL_WINDOW_ECONOMIC_BOOSTS_UNAVAILABLE_FOR_THAT_SHIP"
 msgstr "没有可用于此战舰的经济加成"
+
+msgid "IDS_MODAL_WINDOW_EMOJI_SELECTOR_HEADER"
+msgstr "表情回应"
+
+msgid "IDS_MODAL_WINDOW_EMOJI_SELECTOR_SECTION_1"
+msgstr "收藏"
+
+msgid "IDS_MODAL_WINDOW_EMOJI_SELECTOR_SECTION_1_DESCRIPTION"
+msgstr "一组可在战斗中发送给其他玩家的表情回应。"
+
+msgid "IDS_MODAL_WINDOW_EMOJI_SELECTOR_SECTION_1_SUBTEXT"
+msgstr "表情回应在战斗中不会被消耗。"
 
 msgid "IDS_MODAL_WINDOW_ESCAPE_TO_PORTAL_RESULTS_TITLE"
 msgstr "突击战结果"
@@ -46230,9 +46642,6 @@ msgstr "您成功了！"
 msgid "IDS_MODAL_WINDOW_POSTBATTLE_KEY_BATTLE_RESULTS_EVALUATION_TITLE_7"
 msgstr "您的战舰已被摧毁。"
 
-msgid "IDS_MODAL_WINDOW_POSTBATTLE_KEY_BATTLE_RESULTS_REWARD_TITLE"
-msgstr "您在战斗后得到的奖励："
-
 msgid "IDS_MODAL_WINDOW_POSTBATTLE_KEY_BATTLE_RESULTS_TITLE"
 msgstr "您的得分"
 
@@ -46825,7 +47234,7 @@ msgid "IDS_MODULE_TYPE_MINEBOMBER"
 msgstr "水雷轰炸机"
 
 msgid "IDS_MODULE_TYPE_PLANES"
-msgstr "空军大队"
+msgstr "航空编队"
 
 msgid "IDS_MODULE_TYPE_PRIMARYWEAPONS"
 msgstr "主要武器"
@@ -47342,7 +47751,7 @@ msgid "IDS_MUTE_PLAYER_VOICE_CHAT"
 msgstr "屏蔽此玩家的语音消息"
 
 msgid "IDS_MVP_NOMINATION"
-msgstr "最佳胜者"
+msgstr "胜方MVP"
 
 msgid "IDS_MVP_NOMINATION_DESC"
 msgstr "在自己的团队中获得了最多的基础经验"
@@ -47925,6 +48334,13 @@ msgstr "荷兰"
 
 msgid "IDS_NAVAL_FLAG_NETHERLANDS_DESCRIPTION"
 msgstr "自17世纪以来，荷兰的国旗和海军旗就一直使用一种由红白蓝组成的横向三色旗。荷兰国旗是连续使用时间最长最古老的三色旗之一。"
+
+msgid "IDS_NAVAL_FLAG_NORTH_KOREA"
+msgstr "朝鲜人民军海军"
+
+msgid "IDS_NAVAL_FLAG_NORTH_KOREA_DESCRIPTION"
+msgstr ""
+"朝鲜人民军海军的作战舰艇悬挂的旗帜既不同于国旗，也不同于该军种的军旗。红色旗面象征爱国主义和战斗精神。旗面中央是圣山白头山的图案，在太阳光芒的照耀下以朝鲜民主主义人民共和国国旗的色彩镶边，顶端饰有一颗红星——象征革命传统。蓝白两色象征着为独立和社会主义胜利而奋勇前进的纯洁理想。"
 
 msgid "IDS_NAVAL_FLAG_NORWAY"
 msgstr "挪威皇家海军"
@@ -49263,26 +49679,17 @@ msgstr "所有任务"
 msgid "IDS_NEWBIE_QUESTS_FULL_LIST_HEADER"
 msgstr "所有任务"
 
-msgid "IDS_NEWBIE_QUESTS_HEADER"
-msgstr "海军课程"
-
 msgid "IDS_NEWBIE_QUESTS_RECEIVED_COLON"
 msgstr "已获得奖励："
 
 msgid "IDS_NEWBIE_QUESTS_RECEIVED_TOOLTIP_COLON"
 msgstr "获得奖励："
 
-msgid "IDS_NEWBIE_QUESTS_RETURN_REWARD_DESC"
-msgstr "完成这些任务将助您复健海战技能。课程结束后，您将获得丰厚奖励！"
-
 msgid "IDS_NEWBIE_QUESTS_REWARD_COLON"
 msgstr "完成奖励："
 
 msgid "IDS_NEWBIE_QUESTS_REWARD_TOOLTIP_COLON"
 msgstr "完成奖励："
-
-msgid "IDS_NEWBIE_QUESTS_SHIP_REWARD_DESC"
-msgstr "完成这些任务将助您熟悉海战世界。课程结束后，您将获得一艘新战舰！"
 
 msgid "IDS_NEWBIE_QUESTS_START_TIP_CHAIN_BUTTON"
 msgstr "查看提示"
@@ -49320,17 +49727,23 @@ msgstr "当前等级："
 msgid "IDS_NEWBIE_QUEST_DONE_TASKS_COUNT"
 msgstr "任务完成数："
 
-msgid "IDS_NEWBIE_QUEST_ICON_HINT_BATTLE_DESC"
-msgstr "此类任务可在战斗中完成。通过完成任务，您可以提升战舰操控技巧、射击精准度和战术运用能力。"
+msgid "IDS_NEWBIE_QUEST_ICON_HINT_BATTLE"
+msgstr "此类任务在战斗中完成。完成这些任务，您将能够精进战舰操控技巧、射击准确度与战术指挥能力。"
 
-msgid "IDS_NEWBIE_QUEST_ICON_HINT_PREPARATION_DESC"
-msgstr "此类任务可在港口中完成。通过完成任务，您将学会如何管理您的财产，以及整备战舰。"
+msgid "IDS_NEWBIE_QUEST_ICON_HINT_PREPARATION"
+msgstr "此类任务在港口中完成。完成这些任务，您将学会管理自身资产，并为战舰做好出战准备。"
 
 msgid "IDS_NEWBIE_QUEST_NEW_TASK_ON_LEVEL"
 msgstr "后续任务将在达到权限等级%(level)s后解锁"
 
+msgid "IDS_NEWBIE_QUEST_N_TASK_NUMBER_PINNED_TASK"
+msgstr "任务%(task)s"
+
 msgid "IDS_NEWBIE_QUEST_N_THRESHOLD"
 msgstr "%(level)s级："
+
+msgid "IDS_NEWBIE_QUEST_N_THRESHOLD_PINNED_TASK"
+msgstr "等级%(level)s："
 
 msgid "IDS_NEWBIE_QUEST_PREPARATION_MOTIVATOR_PIN_HINT"
 msgstr "置顶任务"
@@ -49342,7 +49755,7 @@ msgid "IDS_NEWBIE_QUEST_PROGRESSION_HEADER"
 msgstr "进度"
 
 msgid "IDS_NEWBIE_QUEST_PROGRESSION_TOOLTIP_DESC"
-msgstr "每个进度等级包含5项任务。完成任务的奖励会自动发放，最终奖励将是一艘战舰！"
+msgstr "完成任务以进入下一进度等级。完成所有等级后，您将获得最终奖励！"
 
 msgid "IDS_NEWBIE_QUEST_PROGRESSION_TOOLTIP_HEADER"
 msgstr "进度"
@@ -49410,7 +49823,7 @@ msgid "IDS_NEXT_ALLIED_VEHICLE_PREF_TOOLTIP_DESCRIPTION"
 msgstr "镜头切换至友军战舰。"
 
 msgid "IDS_NEXT_BUTTON"
-msgstr "下一个"
+msgstr "下一步"
 
 msgid "IDS_NEXT_LEVEL"
 msgstr "下个等级"
@@ -49560,6 +49973,9 @@ msgstr "空间站402"
 
 msgid "IDS_NOT_MORE_THAN"
 msgstr "不超过"
+
+msgid "IDS_NOT_PINNED_TASKS"
+msgstr "其他"
 
 msgid "IDS_NOT_PURCHASED"
 msgstr "尚未购买"
@@ -49763,6 +50179,12 @@ msgstr "未指定国籍"
 
 msgid "IDS_NO_NEW_SYSTEM_MESSAGES"
 msgstr "无消息"
+
+msgid "IDS_NO_PINNED_CAMPAIGNS_TASKS"
+msgstr "您尚未选择任何战役任务。请在作战任务界面接取任务，以便在战斗中追踪自己的进度。"
+
+msgid "IDS_NO_PINNED_SSE_TASKS"
+msgstr "您没有设定优先任务。请在作战任务界面选择并置顶这些任务，以便在战斗中追踪自己的进度。"
 
 msgid "IDS_NO_READY_PLAYERS_IN_OTHER_FORMATION_TOOLTIP"
 msgstr "敌方团队的玩家未准备好"
@@ -50687,19 +51109,19 @@ msgid "IDS_OP_01_02_FORT_01"
 msgstr "堡垒"
 
 msgid "IDS_OP_01_02_LEEROYY"
-msgstr "已准备好带领工作队攻击敌方基地！"
+msgstr "准备率队突袭敌方基地！"
 
 msgid "IDS_OP_01_02_LEEROY_CHICKEN"
-msgstr "正在对撤退路线进行侦察。祝好运！"
+msgstr "正在侦察撤退路线。祝好运！坚持就是胜利！"
 
 msgid "IDS_OP_01_02_LEEROY_DIED"
-msgstr "战舰无法移动并倾斜！我们正在沉——"
+msgstr "我舰失速，横倾增大！我们正在沉——"
 
 msgid "IDS_OP_01_02_LEEROY_GETS_UGLY"
-msgstr "事情变得更糟了！"
+msgstr "情况急转直下！"
 
 msgid "IDS_OP_01_02_LEEROY_START_ESCAPE"
-msgstr "战舰受损。准备离开战斗地区。"
+msgstr "我舰受损。正在脱离战斗。"
 
 msgid "IDS_OP_01_02_MAIN_TASK_COMPLETED"
 msgstr ""
@@ -56022,29 +56444,32 @@ msgstr "主炮穿甲弹的穿甲能力"
 msgid "IDS_PARAMS_MODIFIER_ARTILLERYRELOADCOEFF"
 msgstr "主炮装填时间"
 
+msgid "IDS_PARAMS_MODIFIER_ASHERANGEBONUS"
+msgstr "高爆炸弹空袭距离"
+
 msgid "IDS_PARAMS_MODIFIER_ASMAXHEALTHCOEFF"
-msgstr "空袭和支援中队飞机生命值"
+msgstr "航空编队飞机生命值"
 
 msgid "IDS_PARAMS_MODIFIER_ASNUMPACKSBONUS"
-msgstr "空袭和支援中队可用次数"
+msgstr "航空编队可用次数"
 
 msgid "IDS_PARAMS_MODIFIER_ASRELOADTIMECOEFF_AIRCARRIER"
-msgstr "空袭和支援中队装填时间"
+msgstr "航空编队装填时间"
 
 msgid "IDS_PARAMS_MODIFIER_ASRELOADTIMECOEFF_AUXILIARY"
-msgstr "空袭和支援中队装填时间"
+msgstr "航空编队装填时间"
 
 msgid "IDS_PARAMS_MODIFIER_ASRELOADTIMECOEFF_BATTLESHIP"
-msgstr "空袭和支援中队装填时间"
+msgstr "航空编队装填时间"
 
 msgid "IDS_PARAMS_MODIFIER_ASRELOADTIMECOEFF_CRUISER"
-msgstr "空袭和支援中队装填时间"
+msgstr "航空编队装填时间"
 
 msgid "IDS_PARAMS_MODIFIER_ASRELOADTIMECOEFF_DESTROYER"
-msgstr "空袭和支援中队装填时间"
+msgstr "航空编队装填时间"
 
 msgid "IDS_PARAMS_MODIFIER_ASRELOADTIMECOEFF_SUBMARINE"
-msgstr "空袭和支援中队装填时间"
+msgstr "航空编队装填时间"
 
 msgid "IDS_PARAMS_MODIFIER_ATBAHEATTIME"
 msgstr "达到最高效率所需的时间"
@@ -56559,6 +56984,9 @@ msgstr "主炮半穿甲弹的伤害"
 msgid "IDS_PARAMS_MODIFIER_GMDAMAGECOEFF"
 msgstr "主炮炮弹伤害"
 
+msgid "IDS_PARAMS_MODIFIER_GMDRUMSHOTDELAY"
+msgstr "连续齐射的装填时间，以及齐射之间的间隔"
+
 msgid "IDS_PARAMS_MODIFIER_GMHEAVYCRUISERCALIBERDAMAGECOEFF"
 msgstr "口径不小于190毫米的主炮的穿甲弹伤害"
 
@@ -56848,7 +57276,7 @@ msgid "IDS_PARAMS_MODIFIER_HYDROPHONEWAVERADIUS"
 msgstr "可发现战舰的距离"
 
 msgid "IDS_PARAMS_MODIFIER_IGNOREPTZBONUS"
-msgstr "使敌方防雷鼓包的防护减弱"
+msgstr "鱼雷/水雷命中防雷鼓包时造成的伤害"
 
 msgid "IDS_PARAMS_MODIFIER_INFINITEWORKHYDROPHONE"
 msgstr "被动声呐定位"
@@ -56866,7 +57294,7 @@ msgid "IDS_PARAMS_MODIFIER_LASTCHANCERELOADCOEFFICIENTAA"
 msgstr "防空持续伤害"
 
 msgid "IDS_PARAMS_MODIFIER_LASTCHANCERELOADCOEFFICIENT_AIRSUPPORT"
-msgstr "空袭和支援中队装填时间"
+msgstr "航空编队装填时间"
 
 msgid "IDS_PARAMS_MODIFIER_LASTCHANCERELOADCOEFFICIENT_ATBA"
 msgstr "副炮装填时间"
@@ -57505,7 +57933,7 @@ msgid "IDS_PARAMS_MODIFIER_TORPEDOVISIBILITYFACTOR"
 msgstr "鱼雷对海被侦察范围"
 
 msgid "IDS_PARAMS_MODIFIER_UWCOEFFBONUS"
-msgstr "防雷鼓包提供的鱼雷/水雷伤害减免率"
+msgstr "防雷鼓包被鱼雷/水雷命中时受到的伤害"
 
 msgid "IDS_PARAMS_MODIFIER_UWSOURCEDMGREDUCTION"
 msgstr "受到鱼雷、水雷和深水炸弹的伤害"
@@ -57557,6 +57985,9 @@ msgstr "战舰的被侦察范围"
 
 msgid "IDS_PARAMS_MODIFIER_VISIBILITYFACTORBYPLANE"
 msgstr "对空被侦察范围"
+
+msgid "IDS_PARAMS_MODIFIER_VISIBILITYFACTORINSMOKE"
+msgstr "烟幕中的被侦察范围"
 
 msgid "IDS_PARAMS_MODIFIER_VISIONDIST"
 msgstr "侦察范围"
@@ -70727,6 +71158,15 @@ msgstr "邪灵"
 msgid "IDS_PCEC163_LEGACY_CAMO"
 msgstr "犯人面具"
 
+msgid "IDS_PCEC500_STARTINGCAMO_TEMPLATE"
+msgstr "模板"
+
+msgid "IDS_PCEC501_COMMONCAMO_TEMPLATE"
+msgstr "模板"
+
+msgid "IDS_PCEC502_SUPERTESTCAMO_TEMPLATE"
+msgstr "模板"
+
 msgid "IDS_PCEC990_TRIALS_BUDENY"
 msgstr "目标"
 
@@ -76334,6 +76774,24 @@ msgstr "先军"
 msgid "IDS_PCEE856_SONGUN_FLAG_DESCRIPTION"
 msgstr "先军——朝鲜的国家政策，形成于20世纪90年代。其主要原则为“军队第一”，宣告了武装力量在国家和社会生活中的主导作用。"
 
+msgid "IDS_PCEE857_QINGDI_FLAG"
+msgstr "青帝"
+
+msgid "IDS_PCEE857_QINGDI_FLAG_DESCRIPTION"
+msgstr ""
+"汉字“红”表示红色，在中国文化中象征幸福、好运和繁荣。红色与中国新年的庆祝活动密切相关：人们用这种颜色的纸质装饰品装点房屋和街道，并把钱装进红包里，祝愿亲人来年安康顺遂。"
+
+msgid "IDS_PCEE858_EU_CA_FLAG"
+msgstr "瑞典-挪威联合王国"
+
+msgid "IDS_PCEE858_EU_CA_FLAG_DESCRIPTION"
+msgstr ""
+"瑞典-"
+"挪威联合王国将两个王国置于同一位君主的统治之下，存在于1814年至1905年。1844年，该联合有了自己的旗帜，其中融合了两国国旗的颜色。它被用作军舰舰首旗，也被绘于瑞典和挪威国旗的左上角。"
+
+msgid "IDS_PCEE858_EU_CA_FLAG_EXTRA_DESCRIPTION"
+msgstr "为了庆祝欧洲巡洋舰在27.1版本中开放抢先体验。"
+
 msgid "IDS_PCEE859_HARALD_HARDRADE_FLAG"
 msgstr "HNoMS哈拉尔·哈德拉达"
 
@@ -76369,6 +76827,13 @@ msgid "IDS_PCEE863_MIKASA_04_FLAG_DESCRIPTION"
 msgstr ""
 "旧日本帝国海军的海军上将旗自1897年至1945年间使用。东乡平八郎海军大将曾将该旗悬挂在三笠号战列舰上，后者是日俄战争时期联合舰队的旗舰。"
 
+msgid "IDS_PCEE865_ANSHAN_FLAG"
+msgstr "鞍山"
+
+msgid "IDS_PCEE865_ANSHAN_FLAG_DESCRIPTION"
+msgstr ""
+"1954年，中华人民共和国设立了“全国人民慰问人民解放军代表团纪念章”（俄收藏界俗称“军事功勋奖章”），以表彰中国人民解放军战士在争取国家自由和独立斗争中的功绩。中国人民解放军全体人员、来自苏联的军事顾问以及海军军官均获颁此奖章。"
+
 msgid "IDS_PCEE866_BEATTY_FLAG"
 msgstr "HMS贝蒂"
 
@@ -76382,6 +76847,12 @@ msgstr "杜·盖克兰"
 msgid "IDS_PCEE867_DUGUESCLIN_FLAG_DESCRIPTION"
 msgstr ""
 "贝特朗·杜·盖克兰是百年战争（1337-1453）时期的法国军事统帅。他以善于强攻防御坚固的要塞而闻名，并于1370年被任命为法国王室统帅——即全军总司令。杜·盖克兰的家族纹章上绘有一只被红色斜带贯穿的黑色双头鹰。"
+
+msgid "IDS_PCEE873_HIJIRI_FLAG"
+msgstr "圣"
+
+msgid "IDS_PCEE873_HIJIRI_FLAG_DESCRIPTION"
+msgstr "708年，在秩父地区发现了日本列岛上的第一处铜矿。在开始开采金属并铸造最早钱币的同时，矿山附近修建了圣神社，以祭祀赐予国家财富的众神。"
 
 msgid "IDS_PCEE998_SECRETSANTA_2"
 msgstr "2016年圣诞老人召集令"
@@ -78110,7 +78581,7 @@ msgid "IDS_PCVO006_EV_HL_17_MESSAGE_NOSFERATU_SPAWN"
 msgstr "航空母舰Great Gorgon被侦察到在第三高塔附近！"
 
 msgid "IDS_PCVO006_EV_HL_17_MESSAGE_RASPUTIN_SPAWN"
-msgstr "注意！拉斯普京在污秽之地时会恢复生命值！"
+msgstr "注意！拉斯普京正在污秽中修复舰体！"
 
 msgid "IDS_PCVO006_EV_HL_17_MESSAGE_START_FILTHDANGER"
 msgstr ""
@@ -79527,7 +79998,7 @@ msgstr ""
 "</p><p>1940年春天，他提出了对珍珠港的美国海军基地进行大规模空袭的想法。进一步的细节于来年年初由他的组员详细说明。1941年12月进行了著名的攻击。外交官延误了转交公文给美国政府，造成攻击是“未宣而战”，这并不是海军大将原意。他后来向他的同仁公开表达对这个事实的不满。</p>"
 
 msgid "IDS_PCZC089_YAMAMOTO_G4M1_MODEL_11_BETTY"
-msgstr "轰炸机Mitsubishi G4M Betty No. 323"
+msgstr "Mitsubishi G4M Betty No. 323轰炸机"
 
 msgid "IDS_PCZC089_YAMAMOTO_G4M1_MODEL_11_BETTY_DESCRIPTION"
 msgstr ""
@@ -87587,8 +88058,29 @@ msgstr "彼得大帝"
 msgid "IDS_PFAB501_BEARN_STOCK"
 msgstr "Levasseur PL.108"
 
+msgid "IDS_PFAB502_JOFFRE_TB"
+msgstr "Breguet Br.810"
+
+msgid "IDS_PFAB701_TONNERE_TB"
+msgstr "Bloch MB.175T"
+
+msgid "IDS_PFAB911_FOUDRE_TB"
+msgstr "S.O.8000 Narval"
+
 msgid "IDS_PFAD501_BEARN_STOCK"
 msgstr "Vought V-156F"
+
+msgid "IDS_PFAD502_JOFFRE_DB"
+msgstr "Breguet Br.810"
+
+msgid "IDS_PFAD503_JOFFRE_PATROL_DB"
+msgstr "Breguet Br.810"
+
+msgid "IDS_PFAD701_TONNERE_DB"
+msgstr "Bloch MB.170 B3"
+
+msgid "IDS_PFAD702_TONNERRE_PATROL_DB"
+msgstr "Bloch MB.170 B3"
 
 msgid "IDS_PFAD901_ASW_T6"
 msgstr "Br.521 Bizerte"
@@ -87608,6 +88100,18 @@ msgstr "LeO H-470"
 msgid "IDS_PFAD907_ASW_T6_CV"
 msgstr "Br.521 Bizerte"
 
+msgid "IDS_PFAD908_ASW_T8_CV"
+msgstr "Bloch MB.170 B.3"
+
+msgid "IDS_PFAD909_ASW_T10_CV"
+msgstr "Br.521 Bizerte"
+
+msgid "IDS_PFAD911_FOUDRE_DB"
+msgstr "SNCAC NC.1070"
+
+msgid "IDS_PFAD921_FOUDRE_PATROL_DB"
+msgstr "SNCAC NC.1070"
+
 msgid "IDS_PFAF001_HD780"
 msgstr "Dewoitine HD.780"
 
@@ -87625,6 +88129,24 @@ msgstr "Bloch MB.157"
 
 msgid "IDS_PFAF501_BEARN_STOCK"
 msgstr "Dewoitine D.373"
+
+msgid "IDS_PFAF504_JOFFRE_PATROL_FIGHTER"
+msgstr "Dewoitine D.790"
+
+msgid "IDS_PFAF505_JOFFRE_SUPP_INTERCEPTOR"
+msgstr "Dewoitine D.790"
+
+msgid "IDS_PFAF711_TONERRE_PATROL_FIGHTER"
+msgstr "Dewoitine D.551"
+
+msgid "IDS_PFAF721_TONNERRE_SUPP_INTERCEPTOR"
+msgstr "Dewoitine D.551"
+
+msgid "IDS_PFAF921_FOUDRE_PATROL_FIGHTER"
+msgstr "SNCASE SE.580"
+
+msgid "IDS_PFAF931_FOUDRE_SUPP_INTERCEPTOR"
+msgstr "SNCASE SE.580"
 
 msgid "IDS_PFAL501_BEARN_STOCK"
 msgstr "Vought V-156F"
@@ -88628,6 +89150,27 @@ msgstr "305 mm HE OEA Mle 1910 mod.1"
 msgid "IDS_PFPB001_BEARN_STOCK"
 msgstr "AP 500-kg G.P. Mle 1930"
 
+msgid "IDS_PFPB002_GP50"
+msgstr "50-kg G.P. Mle 1930"
+
+msgid "IDS_PFPB003_GP100"
+msgstr "100-kg G.P. Mle 1930"
+
+msgid "IDS_PFPB004_GP500"
+msgstr "500-kg G.P. Mle 1930 perforante"
+
+msgid "IDS_PFPB005_TYPE_M_720KG"
+msgstr "720-kg Type M perforante"
+
+msgid "IDS_PFPB006_GP50_HE"
+msgstr "50-kg G.P. Mle 1930"
+
+msgid "IDS_PFPB007_GP500_HE"
+msgstr "500-kg G.P. Mle 1930 explosive"
+
+msgid "IDS_PFPB008_TYPE_M_720KG_HE"
+msgstr "720-kg Type M explosive"
+
 msgid "IDS_PFPD100_DEPTH_113KG"
 msgstr "250 lb. Bomb Mk VIII"
 
@@ -88649,8 +89192,20 @@ msgstr "Bomba Mk 55 de 650 lb."
 msgid "IDS_PFPD106_DEPTH_CV_6"
 msgstr "Bomba Mk VIII de 100 lb."
 
+msgid "IDS_PFPD107_DEPTH_CV_T8"
+msgstr "500-kg G.P. Mle 1930"
+
+msgid "IDS_PFPD108_DEPTH_CV_T10"
+msgstr "720-kg Type M"
+
 msgid "IDS_PFPR001_BEARN_STOCK"
 msgstr "RP3 25lb"
+
+msgid "IDS_PFPR002_RP3_18LB_HE_MK1"
+msgstr "PdR-3 18 lb Mle 1"
+
+msgid "IDS_PFPR003_RP3_60LB_HE_NO1_MK1"
+msgstr "PdR-3 60 lb No1 Mle 1"
 
 msgid "IDS_PFPS001_BEARN_STOCK"
 msgstr "500-kg G.P. Mle 1930"
@@ -88753,6 +89308,68 @@ msgstr "Torped M1947 mod 3"
 
 msgid "IDS_PFPT034_DUGUESCLIN"
 msgstr "550 mm 23DT"
+
+msgid "IDS_PFPT035_M26DAC"
+msgstr "400-мм M26DAC"
+
+msgid "IDS_PFPT036_M26DA"
+msgstr "400-мм M26DA"
+
+msgid "IDS_PFSA106"
+msgstr "霞飞"
+
+msgid "IDS_PFSA106_DESCR"
+msgstr ""
+"<p>法国海军唯一的航空母舰贝阿恩航速较低，无法满足与最新型敦刻尔克级和黎塞留级战列舰协同行动的需求。因此，在1936年时，法国海军开始着手设计新型的高速航空母舰。该舰计划采用与当时正在研发的德·格拉斯级巡洋舰类似的动力系统。</p><p"
+" class=\"p_spacing\"> "
+"</p><p>该级首舰<b>霞飞</b>号于1938年11月18日在圣纳泽尔的庞韦特造船厂铺设龙骨。但在1940年法国投降后，该舰的建造工作被迫中止。第二次世界大战期间及战后，曾有多个续建方案被提出，但最终均未能付诸实施。</p>"
+
+msgid "IDS_PFSA106_FULL"
+msgstr "霞飞"
+
+msgid "IDS_PFSA106_NUMBER"
+msgstr "1"
+
+msgid "IDS_PFSA106_YEAR"
+msgstr "1938"
+
+msgid "IDS_PFSA108"
+msgstr "怒雷"
+
+msgid "IDS_PFSA108_DESCR"
+msgstr ""
+"<p>二战结束后，法国几乎需要从头开始重建本国海军。鉴于航空母舰在战争期间展现出的卓越效率，航空母舰的发展工作成为了法国海军重建的重点方向之一。</p><p"
+" class=\"p_spacing\"> "
+"</p><p>最初的方案之一是继续建造战前已经铺设龙骨的霞飞号航空母舰，但需要对原设计进行大幅修改以适应时代。为此，法国制定了两种方案。两种方案都包括了增加航空燃油储备量、调整机库和飞机升降机的布局，以及加强防空武器配置的改动。</p>"
+
+msgid "IDS_PFSA108_FULL"
+msgstr "怒雷"
+
+msgid "IDS_PFSA108_NUMBER"
+msgstr "1"
+
+msgid "IDS_PFSA108_YEAR"
+msgstr "1945"
+
+msgid "IDS_PFSA110"
+msgstr "惊雷"
+
+msgid "IDS_PFSA110_DESCR"
+msgstr ""
+"<p>第二次世界大战结束后，法国几乎需要从头开始重建本国海军。在法国海军新的发展规划中，航空母舰占据了重要的地位，因为这种舰种在战争期间的作战效率得到了充分的肯定。</p><p"
+" class=\"p_spacing\"> "
+"</p><p>1943年，法国曾提出将尚未完工、已转由自由法国海军控制的<b>让·巴尔</b>号战列舰改造为航空母舰的构想。然而，由于资源短缺，这一计划最终被迫搁置。1945年，法国重新考虑了该方案，预计改造费用为35亿到50亿法郎，工期三到五年。</p><p"
+" class=\"p_spacing\"> "
+"</p><p>然而，战后法国的经济状况以及造船能力的限制，该构想难以实施。此外，改造而来的航空母舰在舰载机数量方面也将逊于当时英国和美国的现代化航空母舰。最终，法国放弃了该计划，转而按照略作修改的原设计继续建造<b>让·巴尔</b>号战列舰。</p>"
+
+msgid "IDS_PFSA110_FULL"
+msgstr "惊雷"
+
+msgid "IDS_PFSA110_NUMBER"
+msgstr "1"
+
+msgid "IDS_PFSA110_YEAR"
+msgstr "1945"
 
 msgid "IDS_PFSA506"
 msgstr "贝阿恩"
@@ -90335,8 +90952,26 @@ msgstr "431 mm/50 Mle 1940（炮塔）"
 msgid "IDS_PFUA991_C10_ART_STOCK"
 msgstr "240 mm/55 Schneider Mle 1930（炮塔）"
 
+msgid "IDS_PFUB531_CV6_TB"
+msgstr "Breguet Br.810"
+
+msgid "IDS_PFUB720_CV8_TB"
+msgstr "Bloch MB.175T"
+
+msgid "IDS_PFUB920_CV10_TB"
+msgstr "S.O.8000 Narval"
+
 msgid "IDS_PFUD501_DB_BEARN"
 msgstr "Vought V-156F"
+
+msgid "IDS_PFUD531_CV6_DB"
+msgstr "Breguet Br.810"
+
+msgid "IDS_PFUD720_CV8_DB"
+msgstr "Bloch MB.170 B3"
+
+msgid "IDS_PFUD920_CV10_DB"
+msgstr "SNCAC NC.1070"
 
 msgid "IDS_PFUE001_C1_ENG_STOCK"
 msgstr "推进系统：3200马力"
@@ -90428,6 +91063,9 @@ msgstr "推进系统：110000马力"
 msgid "IDS_PFUE522_ENG_AIGLE"
 msgstr "推进系统：68000马力"
 
+msgid "IDS_PFUE531_CV6_ENG"
+msgstr "推进系统：125000马力"
+
 msgid "IDS_PFUE601_C7_ENG_STOCK"
 msgstr "推进系统：84000马力"
 
@@ -90493,6 +91131,9 @@ msgstr "推进系统：86433马力"
 
 msgid "IDS_PFUE715_ENG_TST_TERRIBLE"
 msgstr "推进系统：86433马力"
+
+msgid "IDS_PFUE720_CV8_ENG"
+msgstr "推进系统：141000马力"
 
 msgid "IDS_PFUE801_C9_ENG_STOCK"
 msgstr "推进系统：120000马力"
@@ -90593,6 +91234,9 @@ msgstr "推进系统：240000马力"
 msgid "IDS_PFUE919_ENG_DUGUESCLIN"
 msgstr "推进系统：132000马力"
 
+msgid "IDS_PFUE920_CV10_ENG"
+msgstr "推进系统：178000马力"
+
 msgid "IDS_PFUE930_C11_ENG_STOCK"
 msgstr "推进系统：220000马力"
 
@@ -90604,6 +91248,15 @@ msgstr "推进系统：220000马力"
 
 msgid "IDS_PFUF501_FC1_BEARN"
 msgstr "Contrôle de vol Mle 6"
+
+msgid "IDS_PFUF531_CV6_FC"
+msgstr "Contrôle de vol Mle 6"
+
+msgid "IDS_PFUF720_CV8_FC"
+msgstr "Contrôle de vol Mle 8"
+
+msgid "IDS_PFUF920_CV10_FC"
+msgstr "Contrôle de vol Mle 10"
 
 msgid "IDS_PFUH001_C1_HULL_A"
 msgstr "布甘维尔(A)"
@@ -90725,6 +91378,9 @@ msgstr "诺曼底(A)"
 msgid "IDS_PFUH522_B6_HULL_B"
 msgstr "诺曼底(B)"
 
+msgid "IDS_PFUH531_CV6_HULL"
+msgstr "霞飞"
+
 msgid "IDS_PFUH601_C7_HULL_A"
 msgstr "阿尔及利亚(A)"
 
@@ -90805,6 +91461,9 @@ msgstr "非洲女郎"
 
 msgid "IDS_PFUH718_HULL_BLACK_GASCOGNE"
 msgstr "加斯科涅B"
+
+msgid "IDS_PFUH720_CV8_HULL"
+msgstr "怒雷"
 
 msgid "IDS_PFUH801_C9_HULL_A"
 msgstr "路易九世(A)"
@@ -90913,6 +91572,9 @@ msgstr "拉罗谢尔"
 
 msgid "IDS_PFUH919_DUGUESCLIN"
 msgstr "杜·盖克兰"
+
+msgid "IDS_PFUH920_CV10_HULL"
+msgstr "惊雷"
 
 msgid "IDS_PFUH930_C11_HULL_STOCK"
 msgstr "孔代"
@@ -99546,6 +100208,9 @@ msgstr "声呐脉冲较宽"
 msgid "IDS_PINGER_WAVE_WIDTH_LOW"
 msgstr "声呐脉冲较窄"
 
+msgid "IDS_PINNED_TASKS"
+msgstr "优先"
+
 msgid "IDS_PIPA002_152MM_53_HE_DUCA"
 msgstr "152 mm proiettili HE"
 
@@ -100796,16 +101461,16 @@ msgid "IDS_PISC519_YEAR"
 msgstr "1934"
 
 msgid "IDS_PISC520"
-msgstr "梅塞克泰特"
+msgstr "暗夜太阳船"
 
 msgid "IDS_PISC520_DESCR"
 msgstr ""
-"<p>扎尔汗的旗舰<b>梅塞克泰特</b>号得名于埃及神拉所乘的太阳船，他曾乘此船穿越冥界。帝国臣民相信，众神亲自赐予这艘战舰以毁灭威能，足以击碎混沌的造物。</p><p"
+"<p>扎尔汗的旗舰<b>暗夜太阳船</b>得名于埃及神拉所乘的太阳船，他曾乘此船穿越冥界。帝国臣民相信，众神亲自赐予这艘战舰以毁灭威能，足以击碎混沌的造物。</p><p"
 " class=\"p_spacing\"> "
-"</p><p>当夜幕降临、月亮升上天空，<b>梅塞克泰特</b>号便离开港湾。它驶向何方，连祭司们也不知道。但帝国的每一位臣民都清楚一件事：这艘战舰必须在黎明前返回。而一切挡路之物，都将永远留在大河的黑色水底。</p>"
+"</p><p>当夜幕降临、月亮升上天空，<b>暗夜太阳船</b>便离开港湾。它驶向何方，连祭司们也不知道。但帝国的每一位臣民都清楚一件事：这艘战舰必须在黎明前返回。而一切挡路之物，都将永远留在大河的黑色水底。</p>"
 
 msgid "IDS_PISC520_FULL"
-msgstr "梅塞克泰特"
+msgstr "暗夜太阳船"
 
 msgid "IDS_PISC520_NUMBER"
 msgstr "1"
@@ -101768,7 +102433,7 @@ msgid "IDS_PIUH916_HULL_BLACK_RUGGIERO_DI_LAURIA"
 msgstr "鲁杰罗·迪·劳里亚B"
 
 msgid "IDS_PIUH917_HULL_MESECTET"
-msgstr "梅塞克泰特"
+msgstr "暗夜太阳船"
 
 msgid "IDS_PIUI700_F_AQUILA"
 msgstr "Reggiane Re.2001"
@@ -102557,7 +103222,7 @@ msgid "IDS_PJAM530_KUZURYU_TOP"
 msgstr "愛知 M6A1B “南山”"
 
 msgid "IDS_PJAS001_F1M2"
-msgstr "三菱 F1M2 零式水觀"
+msgstr "三菱 F1M2 零式水観"
 
 msgid "IDS_PJAS002_YOKOSUKA_E1Y"
 msgstr "橫須賀 E1Y 十四式水偵"
@@ -102587,7 +103252,7 @@ msgid "IDS_PJAS010_KAWANISHI_E7K"
 msgstr "川西 E7K 九四式水偵"
 
 msgid "IDS_PJAS901"
-msgstr "三菱 F1M2-K 零式練習水觀"
+msgstr "三菱 F1M2-K 零式練習水観"
 
 msgid "IDS_PJEE001_JAPAN_DESC"
 msgstr "在一面白布上以红色原型图案至于布面中心，代表着旭日，这是古时代日本的象征。"
@@ -103320,6 +103985,12 @@ msgstr "356 mm/45 41st Year Type（双联装炮塔）"
 
 msgid "IDS_PJGM243_406MM_52_MK_5_16_QUADRUPLE"
 msgstr "406 mm/52（MK-5-16炮座）"
+
+msgid "IDS_PJGM251_203MM_50_TRIPLE"
+msgstr "203 mm/50 3rd Year Type No.2（三联装炮塔）"
+
+msgid "IDS_PJGM252_203MM_50_TRIPLE_RF"
+msgstr "203 mm/50 3rd Year Type No.2（三联装炮塔）"
 
 msgid "IDS_PJGM538_5IN54_MK16"
 msgstr "127 mm/54 Mk.16（Mk.39炮座）"
@@ -104197,6 +104868,12 @@ msgstr "457 mm AP/APC Type91"
 msgid "IDS_PJPA188_457MM_HE_HAKUSAN"
 msgstr "457 mm HE Type0"
 
+msgid "IDS_PJPA189_203MM_HE_HIJIRI"
+msgstr "203 mm HE Type0"
+
+msgid "IDS_PJPA190_203MM_AP_HIJIRI"
+msgstr "203 mm AP Type91"
+
 msgid "IDS_PJPA301_SHELL_305MM_AP_850LBS_SAND"
 msgstr "305 mm AP 850 lb mod.1"
 
@@ -104689,6 +105366,12 @@ msgstr "Type95 mod. 5"
 msgid "IDS_PJPT071_CHOKAI"
 msgstr "Type93"
 
+msgid "IDS_PJPT072_HIJIRI"
+msgstr "Type93 mod. 3"
+
+msgid "IDS_PJPT073_HIJIRI_2"
+msgstr "Type93"
+
 msgid "IDS_PJPT104_HOSHO_STOCK"
 msgstr "Type 91 mod.0"
 
@@ -105141,7 +105824,7 @@ msgid "IDS_PJSA908"
 msgstr "毅鹤"
 
 msgid "IDS_PJSA908_DESCR"
-msgstr "这艘高航速航空母舰就其尺寸而言，具有良好的反鱼雷防护。此战舰的部分空军大队配备了发烟器，能够迅速制造烟幕。"
+msgstr "这艘高航速航空母舰就其尺寸而言，具有良好的反鱼雷防护。此战舰的部分航空编队配备了发烟器，能够迅速制造烟幕。"
 
 msgid "IDS_PJSA908_FULL"
 msgstr "毅鹤"
@@ -106698,7 +107381,7 @@ msgstr "鸟海"
 
 msgid "IDS_PJSC529_DESCR"
 msgstr ""
-"<p>高雄级巡洋舰四号舰由三菱长期造船厂所建造。在第四舰队事件暴露出日本舰艇船体结构强度不足后，<b>鸟海</b>号于1936到1937年间在横须贺进行了现代化改造。</p><p"
+"<p>高雄级巡洋舰四号舰由三菱长崎造船厂所建造。在第四舰队事件暴露出日本舰艇船体结构强度不足后，<b>鸟海</b>号于1936到1937年间在横须贺进行了现代化改造。</p><p"
 " class=\"p_spacing\"> "
 "</p><p>1941年底，该舰参与了马来亚作战；1942年又先后投入婆罗洲、苏门答腊和爪哇的登陆行动。同年4月，<b>鸟海</b>号还参加了印度洋通商破坏作战。1942年8月，在萨沃岛海战中，<b>鸟海</b>号与第6巡洋舰战队协同击沉了4艘敌舰。1943年，该舰又在横须贺进行了两次改造。</p><p"
 " class=\"p_spacing\"> "
@@ -106731,6 +107414,26 @@ msgstr "1"
 
 msgid "IDS_PJSC530_YEAR"
 msgstr "1944"
+
+msgid "IDS_PJSC539"
+msgstr "圣"
+
+msgid "IDS_PJSC539_DESCR"
+msgstr ""
+"<p>第一次世界大战期间，海军造船工程师平贺让提出了一型排水量达11000吨的轻巡洋舰方案，名为“设计X”。该方案计划装备三到四门单装305毫米火炮。从设计理念来看，该舰与美国海军在同一时期所提出的侦察巡洋舰草案类似。</p><p"
+" class=\"p_spacing\"> "
+"</p><p>20世纪20年代初，该方案在经过修改后，成为了一型重巡洋舰，装备有三座三联装203毫米火炮，并配有新型高平两用炮和鱼雷发射管。该舰的设计初衷是与吹雪级驱逐舰协同行动。</p><p"
+" class=\"p_spacing\"> "
+"</p><p>然而，这一方案最终未能实现。日本海军没有选择建造新型巡洋舰，而是决定以当时正在建造的古鹰级巡洋舰为基础进行改进。</p>"
+
+msgid "IDS_PJSC539_FULL"
+msgstr "圣"
+
+msgid "IDS_PJSC539_NUMBER"
+msgstr "1"
+
+msgid "IDS_PJSC539_YEAR"
+msgstr "1922"
 
 msgid "IDS_PJSC540"
 msgstr "筑后"
@@ -108299,6 +109002,9 @@ msgstr "410 mm/50 10th Year Type Mod.A（三联装炮塔）"
 msgid "IDS_PJUA821_C9_ART_STOCK"
 msgstr "203 mm/50 3rd Year Type No.2（E式炮塔）"
 
+msgid "IDS_PJUA829_ART_HIJIRI"
+msgstr "203 mm/50 3rd Year Type No.2（三联装炮塔）"
+
 msgid "IDS_PJUA831_D9_ART_STOCK"
 msgstr "127 mm/50 3rd Year Type（C型炮座）"
 
@@ -109132,6 +109838,9 @@ msgstr "推进系统：135000马力"
 
 msgid "IDS_PJUE822_B9_ENG_STOCK"
 msgstr "推进系统：132000马力"
+
+msgid "IDS_PJUE829_ENG_HIJIRI"
+msgstr "推进系统：137500马力"
 
 msgid "IDS_PJUE831_C9_ENG_STOCK"
 msgstr "推进系统：152000马力"
@@ -110014,6 +110723,9 @@ msgstr "大凤(A)"
 msgid "IDS_PJUH822_TAIHO_1945"
 msgstr "大凤(B)"
 
+msgid "IDS_PJUH829_HULL_HIJIRI"
+msgstr "圣"
+
 msgid "IDS_PJUH831_IZUMO_1938"
 msgstr "出云(A)"
 
@@ -110809,6 +111521,9 @@ msgstr "Type9"
 msgid "IDS_PJUS828_SUO_RARE_BEAST_BATTLESHIP"
 msgstr "Type8"
 
+msgid "IDS_PJUS829_SUO_HIJIRI"
+msgstr "Type9"
+
 msgid "IDS_PJUS831_SUO"
 msgstr "Type9 mod.1"
 
@@ -111273,6 +111988,9 @@ msgstr "Type90 mod.1"
 
 msgid "IDS_PJUT819_TORP_HAKUSAN"
 msgstr "Type8 mod.1"
+
+msgid "IDS_PJUT829_TORP_HIJIRI"
+msgstr "Type93"
 
 msgid "IDS_PJUT901_D10_TORP_STOCK"
 msgstr "Type93"
@@ -111761,7 +112479,7 @@ msgid "IDS_PORT_BLACKSEAHONOR_TOOLTIP"
 msgstr "Honor港"
 
 msgid "IDS_PORT_CHINAARPEGGIO"
-msgstr "龙"
+msgstr "龙之港"
 
 msgid "IDS_PORT_CHINAARPEGGIO_TOOLTIP"
 msgstr "龙之港"
@@ -112308,7 +113026,7 @@ msgid "IDS_PREFERENCES_KEYBINDINGS_SECTION_HEADER_SHIPS_MOVEMENT"
 msgstr "移动"
 
 msgid "IDS_PREFERENCES_KEYBINDINGS_SECTION_HEADER_SHIPS_RTS_AIR_SUPPORT"
-msgstr "部署支援中队时的俯视视角"
+msgstr "部署航空编队时的俯视视角"
 
 msgid "IDS_PREFERENCES_KEYBINDINGS_SECTION_HEADER_SHIPS_SUBMARINE"
 msgstr "潜艇"
@@ -122633,7 +123351,7 @@ msgid "IDS_PVECOMMON_CUSTOM_NAME_COMMAND"
 msgstr "军队指挥官"
 
 msgid "IDS_PVECOMMON_ENEMY_SUBMARINES"
-msgstr "敌方潜艇"
+msgstr "艘敌方潜艇"
 
 msgid "IDS_PVECOMMON_ENEMY_TORPEDOES_A"
 msgstr "枚鱼雷命中友军战舰"
@@ -124337,6 +125055,12 @@ msgstr "下水仪式"
 msgid "IDS_PWES400_TORDENSKJOLD_HOUND"
 msgstr "猎犬"
 
+msgid "IDS_PWES401_LOCHNESS_EA"
+msgstr "晦暗水域"
+
+msgid "IDS_PWES402_JOTUN_EA"
+msgstr "巨魔洞穴"
+
 msgid "IDS_PWES500_HALLAND_NY23"
 msgstr "银白漩涡"
 
@@ -125035,8 +125759,10 @@ msgstr "联合力量"
 
 msgid "IDS_PWSB504_DESCR"
 msgstr ""
-"<p>从19世纪中叶开始的意大利和奥匈帝国之间的海军军备竞赛在一战之前达到了高潮。为了回应拉德茨基级铁甲舰的建造，意大利开始建造优于所有奥匈战舰的但丁·阿利吉耶里无畏舰。奥匈帝国需要对此做出对等的回应。在提交的初步方案中，最佳方案是打造其衍生型，将12门主炮置于4座三联装炮塔中。1910年，第一艘新型战列舰<b>联合力量</b>开始建造。她于1912年服役，成为海军旗舰，也是地中海最强的战列舰。在战争末期，1918年11月1日，已准备好移交给塞尔维亚-"
-"克罗地亚-斯洛文尼亚王国海军的<b>联合力量</b>被意大利击沉。</p>"
+"<p>第一次世界大战前夕，意大利与奥匈帝国之间的海军军备竞赛达到了顶峰。当时，意大利的但丁·阿利吉耶里级无畏舰火力超过了奥匈帝国的现役战舰。为了与之对应，奥匈帝国便开始着手研发新型战列舰。1909年，奥匈帝国选定了一型在四座主炮塔内装备十二门主炮的设计方案。次年，该级的首舰<b>联合力量</b>号便在的里雅斯特铺设龙骨。</p><p"
+" class=\"p_spacing\"> "
+"</p><p><b>联合力量</b>号于1912年正式服役，成为奥匈帝国海军的旗舰。第一次世界大战爆发之际，该舰曾将遇刺的斐迪南大公及其妻子的遗体运往的里雅斯特。战争期间，该舰一直停泊在波拉海军基地，只有偶尔会出海进行射击训练。1918年11月1日，在奥匈帝国海军即将移交给塞尔维亚-"
+"克罗地亚-斯洛文尼亚王国海军之际，<b>联合力量</b>号在港口被意大利海军的蛙人炸沉。</p>"
 
 msgid "IDS_PWSB504_FULL"
 msgstr "联合力量"
@@ -125052,7 +125778,11 @@ msgstr "卡尔十四世·约翰"
 
 msgid "IDS_PWSB509_DESCR"
 msgstr ""
-"根据《凡尔赛条约》，德国海军的战舰排水量不能超过10000吨；然而，这些限制并不适用于为其他国家建造的战舰。一战后，德国还有数百艘未完成的战舰。而部分已完工的战舰销往国外。瑞典为了加强海军实力，可能曾尝试购买并建成一艘德国战列舰。"
+"<p>根据《凡尔赛条约》的规定，德国海军不得拥有排水量超过10000吨的战舰。然而，这些限制并不适用于德国造船厂为其他国家建造的军舰。</p><p "
+"class=\"p_spacing\"> "
+"</p><p>第一次世界大战结束后，德国仍然拥有数百艘未能在战争结束前完工的舰艇。其中一部分后来得以继续建造，并售予其他国家。</p><p "
+"class=\"p_spacing\"> "
+"</p><p>瑞典可能成为其中一个潜在的购买国。当时，瑞典为了增强本国海军，考虑过从国外购置战列舰。而德国战列舰便有可能成为瑞典此类舰艇设计方案的基础。</p>"
 
 msgid "IDS_PWSB509_FULL"
 msgstr "卡尔十四世·约翰"
@@ -125088,7 +125818,9 @@ msgstr "狮鹫"
 
 msgid "IDS_PWSC101_DESCR"
 msgstr ""
-"<p>在20世纪30年代初期，波兰海军顺应趋势，开始建造能够独立行动的大型布雷舰。这种战舰理应配备不亚于驱逐舰的武器，并能在和平时期充当训练舰。波兰新型布雷舰于1934年铺设龙骨，2年后下水，并于1938年投入服役。在敌对行动中，<b>狮鹫</b>的任务是设下水雷区，以保护波兰唯一的格丁尼亚海港免受两栖攻击。1939年9月1日，即二战的第一天，此战舰遭到空袭。两天后她遭到德国驱逐舰的炮击并再次遭到空袭。她在多次被机载炸弹击中后沉没。</p>"
+"<p>20世纪30年代初，波兰海军顺应趋势，开始建造能够独立行动的大型布雷舰。这类舰艇理应配备不亚于驱逐舰的武器，并能在和平时期充当训练舰。</p><p"
+" class=\"p_spacing\"> "
+"</p><p><b>狮鹫</b>号由法国勒阿弗尔诺曼造船厂建造。根据最初的作战计划，一旦波兰与德国或苏联爆发战争，该舰便需要布设水雷防线，以保护波兰的主要港口格丁尼亚免受敌方海上登陆部队的威胁。然而，第二次世界大战爆发后的最初几天，<b>狮鹫</b>号便遭到德国驱逐舰和航空兵的轮番攻击。1939年9月3日，她在多次被机载炸弹击中后沉没。</p>"
 
 msgid "IDS_PWSC101_FULL"
 msgstr "狮鹫"
@@ -125226,7 +125958,11 @@ msgstr "埃利"
 
 msgid "IDS_PWSC506_DESCR"
 msgstr ""
-"<p>意大利轻巡洋舰尤金尼奥·迪·萨伏伊号于1933年7月在热那亚的安萨尔多造船厂铺设龙骨，并于1936年1月服役。这艘巡洋舰因参与对西班牙共和国的封锁和环球航行而闻名。在二战期间，此战舰积极参与了地中海的军事行动，包括卡拉布里亚海战和对马耳他船团的袭击。1942年底，这艘巡洋舰遭到美国飞机袭击而受损。意大利投降后，她被用作训练舰。1951年，尤金尼奥·迪·萨伏伊号被移交给希腊，并更名为<b>埃利</b>，成为希腊皇家海军的旗舰和海军司令部。从1952年到1958年，希腊国王一直乘坐这艘巡洋舰对外进行正式访问。</p>"
+"<p>意大利的第四批次奥斯塔公爵级欧根亲王号巡洋舰，于1936年在热那亚的安萨尔多造船厂建造完毕。1937年，该舰参与了对西班牙共和国的封锁行动。1938年到1939年间，该舰与其姊妹舰一同进行了环球航行。</p><p"
+" class=\"p_spacing\"> "
+"</p><p>第二次世界大战期间，该舰积极参与了地中海战场的军事行动，包括卡拉布里亚海战以及针对英国赴马耳他运输船队的袭击。1942年底，该舰遭到美国航空兵的攻击并受损。意大利投降后，该舰被用作训练舰。</p><p"
+" class=\"p_spacing\"> "
+"</p><p>1950年，该舰作为战争赔偿移交给希腊，更名为<b>埃利</b>号，并成为了希腊海军的旗舰。1952年到1958年间，该舰还曾载运时任希腊国王保罗一世进行国事访问。</p>"
 
 msgid "IDS_PWSC506_FULL"
 msgstr "埃利"
@@ -125300,8 +126036,9 @@ msgstr "塔特拉"
 
 msgid "IDS_PWSD102_DESCR"
 msgstr ""
-"<p>到20世纪头十年结束时，在奥匈帝国海军服役的驱逐舰已经落伍。因此，海军领导人订购了6艘不逊色于外国海军的现代驱逐舰。多家造船公司参与了设计驱逐舰的竞标，最终中标的是匈牙利冈茨-"
-"丹比乌斯造船厂。此战舰于1915年在维耶斯泰附近的一场小规模冲突中开始她的服役生涯，<b>塔特拉</b>在姊妹舰利卡号的协助下击沉了意大利驱逐舰旋风号。随后，这艘驱逐舰参加了第一次杜拉佐海战和对奥特朗托大坝的袭击。在一战后，此战舰被移交给意大利海军，并更名为法萨纳号。</p>"
+"<p>到20世纪头十年结束时，奥匈帝国海军装备的骠骑兵级驱逐舰已明显落伍。为了增强本国的海军实力，奥匈帝国订购了六艘新型驱逐舰，以使其能够与其他国家的同类舰艇抗衡。</p><p"
+" class=\"p_spacing\"> </p><p><b>塔特拉</b>号驱逐舰由冈茨-"
+"丹比乌斯造船厂建造。1915年5月24日，在维耶斯泰附近的一场小规模冲突中，该舰与姊妹舰利卡号共同击沉了意大利驱逐舰旋风号。1915年12月28日，<b>塔特拉</b>号参加了第一次都拉佐海战，并于1917年12月参加了奥特朗托海峡海战。第一次世界大战结束后，该舰被移交给了意大利海军，并更名为法萨纳号。</p>"
 
 msgid "IDS_PWSD102_FULL"
 msgstr "塔特拉"
@@ -125317,7 +126054,11 @@ msgstr "罗慕路斯"
 
 msgid "IDS_PWSD103_DESCR"
 msgstr ""
-"<p>《华盛顿海军条约》和《伦敦海军条约》的众多签署国试图找出条约文本中的漏洞。条约限定了战舰类型的大小和武器，但对于排水量小于600吨的战舰数量不受限制。意大利在20世纪30年代建造了32艘斯皮卡级驱逐舰，她们在武器和速度方面已接近成型的驱逐舰。1939年，瑞典向意大利购买了该舰级首批生产的两艘战舰斯皮卡号和阿斯托号，随后分别更名为<b>罗慕路斯</b>和雷姆斯号。</p>"
+"<p>《华盛顿海军条约》和《伦敦海军条约》虽然对军舰的建造作出了诸多限制，但允许无限量建造排水量不足600吨的舰艇。</p><p "
+"class=\"p_spacing\"> "
+"</p><p>1932年到1938年间，意大利海军陆续装备了32艘斯皮卡级鱼雷艇。这些舰艇名义上不受条约限制，但其航速和武器配置却已接近早期型号的驱逐舰。1939年，瑞典从意大利购入了该级的前两艘舰艇——斯皮卡号和阿斯托号，并分别将其更名为<b>罗慕路斯</b>号和雷姆斯号。</p><p"
+" class=\"p_spacing\"> "
+"</p><p>1940年，英国担心瑞典新购入的驱逐舰可能落入德国手中，遂在法罗群岛将其扣押。经过外交谈判后，<b>罗慕路斯</b>号和雷姆斯号、以及另外两艘塞拉级驱逐舰最终全部获准离开。</p>"
 
 msgid "IDS_PWSD103_FULL"
 msgstr "罗慕路斯"
@@ -127948,7 +128689,7 @@ msgstr "突击者"
 
 msgid "IDS_PXSA807_DESCR"
 msgstr ""
-"第一艘采用了特殊结构的美国航空母舰。该舰搭载了规模庞大的空军大队，拥有航空母舰中相当快的航速。但她的缺点包括反鱼雷防护欠缺和不实用的飞机升降台布局，后者拖慢了空军大队的作业速度。"
+"第一艘采用了特殊结构的美国航空母舰。该舰搭载了规模庞大的航空编队，拥有航空母舰中相当快的航速。但她的缺点包括反鱼雷防护欠缺和不实用的飞机升降台布局，后者拖慢了航空编队的作业速度。"
 
 msgid "IDS_PXSA807_FULL"
 msgstr "突击者"
@@ -131351,6 +132092,9 @@ msgstr "宫廷"
 msgid "IDS_PZES310_HUANGDI_GOLD"
 msgstr "龙袍"
 
+msgid "IDS_PZES311_QINGDI_GOLD"
+msgstr "青帝"
+
 msgid "IDS_PZES400_WAAAGH"
 msgstr "战锤40K：兽人"
 
@@ -132594,7 +133338,10 @@ msgid "IDS_PZSB559"
 msgstr "先军"
 
 msgid "IDS_PZSB559_DESCR"
-msgstr "用于测试的战舰。"
+msgstr ""
+"<p>1949年，朝鲜民主主义人民共和国以内务省海上警备力量为基础，组建了隶属于国防部的海军。其舰队包括鱼雷艇、美国和日本的扫雷舰，其中部分舰艇于1948到1949年间随叛逃的韩国舰艇乘员一同转入朝鲜海军。此外，舰队还拥有一个猎潜舰大队及其他小型舰艇。</p><p"
+" class=\"p_spacing\"> "
+"</p><p>朝鲜海军也有可能获得大型军舰。第二次世界大战结束后，苏联曾向中国和朝鲜移交自己缴获的军事装备，其中也包括日本装备。因此，驱逐舰、巡洋舰，甚至战列舰都有可能成为其潜在的移交对象。</p>"
 
 msgid "IDS_PZSB559_FULL"
 msgstr "先军"
@@ -132603,6 +133350,23 @@ msgid "IDS_PZSB559_NUMBER"
 msgstr "1"
 
 msgid "IDS_PZSB559_YEAR"
+msgstr "1936"
+
+msgid "IDS_PZSB569"
+msgstr "青帝"
+
+msgid "IDS_PZSB569_DESCR"
+msgstr ""
+"<p>在中国神话中，青帝护佑东方，并与木元素相关联。他的形象常与传说中的中国第一位帝王伏羲联系在一起。伏羲是一位文化英雄，据传说，他教会了人们狩猎和捕鱼。</p><p"
+" class=\"p_spacing\"> </p><p>在中国文化中，绿色象征春天的焕新与自然界的生命力。</p>"
+
+msgid "IDS_PZSB569_FULL"
+msgstr "青帝"
+
+msgid "IDS_PZSB569_NUMBER"
+msgstr "1"
+
+msgid "IDS_PZSB569_YEAR"
 msgstr "1944"
 
 msgid "IDS_PZSB610"
@@ -133455,6 +134219,9 @@ msgstr "152 mm/47 Mk.16（炮塔）"
 msgid "IDS_PZUA813_ART_SONGUN"
 msgstr "380 mm/52 SK C/34（Drh LC/34炮座）"
 
+msgid "IDS_PZUA814_ART_QINGDI"
+msgstr "380 mm/52 SK C/34（Drh LC/34炮座）"
+
 msgid "IDS_PZUA900_D11_ART_STOCK"
 msgstr "127 mm/38 Mk.12（Mk.38炮座）"
 
@@ -133624,6 +134391,9 @@ msgid "IDS_PZUE812_ENG_CHIDI"
 msgstr "推进系统：120000马力"
 
 msgid "IDS_PZUE813_ENG_SONGUN"
+msgstr "推进系统：163026马力"
+
+msgid "IDS_PZUE814_ENG_QINGDI"
 msgstr "推进系统：163026马力"
 
 msgid "IDS_PZUE900_D11_ENG_STOCK"
@@ -133830,6 +134600,9 @@ msgstr "赤帝"
 msgid "IDS_PZUH815_HULL_SONGUN"
 msgstr "先军"
 
+msgid "IDS_PZUH816_HULL_QINGDI"
+msgstr "青帝"
+
 msgid "IDS_PZUH900_D11_HULL_STOCK"
 msgstr "昆明"
 
@@ -134028,6 +134801,9 @@ msgstr "Mk9"
 msgid "IDS_PZUS815_SUO_SONGUN"
 msgstr "Mk9"
 
+msgid "IDS_PZUS816_SUO_QINGDI"
+msgstr "Mk9"
+
 msgid "IDS_PZUS900_D11_SUO_STOCK"
 msgstr "Mk11 mod.1"
 
@@ -134182,6 +134958,9 @@ msgid "IDS_PZUT807_TORP_CHIDI"
 msgstr "533 mm Mk XV"
 
 msgid "IDS_PZUT808_TORP_SONGUN"
+msgstr "G7a T1"
+
+msgid "IDS_PZUT809_TORP_QINGDI"
 msgstr "G7a T1"
 
 msgid "IDS_PZUT900_D11_TORP_STOCK"
@@ -135738,6 +136517,9 @@ msgstr "损失飞机数"
 msgid "IDS_RECEIVED_AIRPLANES_KILLED_HINT"
 msgstr "在此战斗中失去的飞机数"
 
+msgid "IDS_RECEIVED_AIRPLANES_KILLED_PATROL_AIRSUP"
+msgstr "损失飞机数"
+
 msgid "IDS_RECEIVED_COLON"
 msgstr "获得："
 
@@ -136509,9 +137291,6 @@ msgstr "%(_amount)s天Lesta加值账号"
 msgid "IDS_REWARDS_PL_WOWS_PREMIUM_TITLE"
 msgstr "%(_amount)s天战舰加值账号"
 
-msgid "IDS_REWARDS_RECEIVED"
-msgstr "已获得奖励"
-
 msgid "IDS_REWARDS_SALTPETER_TITLE"
 msgstr "%(_amount)s网站筹码"
 
@@ -136632,6 +137411,12 @@ msgstr "精英指挥官经验"
 msgid "IDS_REWARD_ELITE_CREW_BOOK_TITLE"
 msgstr "精英指挥官教材"
 
+msgid "IDS_REWARD_EMOJIPACK_PCOP002_DESCRIPTION"
+msgstr "为庆祝农历新年而推出的表情包。"
+
+msgid "IDS_REWARD_EMOJIPACK_PCOP002_TITLE"
+msgstr "农历新年"
+
 msgid "IDS_REWARD_EVENTUM_10_TITLE"
 msgstr "夏季代币"
 
@@ -136642,10 +137427,10 @@ msgid "IDS_REWARD_EVENTUM_2_TITLE"
 msgstr "新年证书"
 
 msgid "IDS_REWARD_EVENTUM_3_TITLE"
-msgstr "赛博代币"
+msgstr "欧洲代币"
 
 msgid "IDS_REWARD_EVENTUM_4_TITLE"
-msgstr "古罗斯代币"
+msgstr "红色信封"
 
 msgid "IDS_REWARD_EVENTUM_5_TITLE"
 msgstr "地图碎片"
@@ -137993,51 +138778,57 @@ msgid "IDS_REWARD_LOOTBOX_PCL053_LUNARNY_FREE_SLOT_0_COMMON_GROUP_TITLE_FULL"
 msgstr " "
 
 msgid "IDS_REWARD_LOOTBOX_PCL053_LUNARNY_FREE_SLOT_0_TITLE_FULL"
-msgstr "加值战舰或永久涂装"
-
-msgid ""
-"IDS_REWARD_LOOTBOX_PCL053_LUNARNY_FREE_SLOT_0_VALUABLE_GROUP_1_TITLE_FULL"
-msgstr "加值战舰"
-
-msgid ""
-"IDS_REWARD_LOOTBOX_PCL053_LUNARNY_FREE_SLOT_0_VALUABLE_GROUP_1_TITLE_SHORT"
 msgstr "战舰"
 
 msgid ""
+"IDS_REWARD_LOOTBOX_PCL053_LUNARNY_FREE_SLOT_0_VALUABLE_GROUP_1_TITLE_FULL"
+msgstr "IX级战舰"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL053_LUNARNY_FREE_SLOT_0_VALUABLE_GROUP_1_TITLE_SHORT"
+msgstr "IX级"
+
+msgid ""
 "IDS_REWARD_LOOTBOX_PCL053_LUNARNY_FREE_SLOT_0_VALUABLE_GROUP_2_TITLE_FULL"
-msgstr "永久涂装"
+msgstr "VI–VIII级战舰"
 
 msgid ""
 "IDS_REWARD_LOOTBOX_PCL053_LUNARNY_FREE_SLOT_0_VALUABLE_GROUP_2_TITLE_SHORT"
-msgstr "涂装"
+msgstr "VI–VIII级"
 
 msgid "IDS_REWARD_LOOTBOX_PCL053_LUNARNY_FREE_TITLE"
-msgstr "农历新年"
+msgstr "红色宝塔"
 
 msgid "IDS_REWARD_LOOTBOX_PCL053_LUNARNY_FREE_TITLE_QUOTES"
-msgstr "“农历新年”"
+msgstr "“红色宝塔”"
 
 msgid "IDS_REWARD_LOOTBOX_PCL054_LUNARNY_PREM_SLOT_0_COMMON_GROUP_TITLE_FULL"
 msgstr " "
 
 msgid "IDS_REWARD_LOOTBOX_PCL054_LUNARNY_PREM_SLOT_0_TITLE_FULL"
-msgstr "加值战舰或永久涂装"
-
-msgid ""
-"IDS_REWARD_LOOTBOX_PCL054_LUNARNY_PREM_SLOT_0_VALUABLE_GROUP_1_TITLE_FULL"
-msgstr "加值战舰"
-
-msgid ""
-"IDS_REWARD_LOOTBOX_PCL054_LUNARNY_PREM_SLOT_0_VALUABLE_GROUP_1_TITLE_SHORT"
 msgstr "战舰"
 
 msgid ""
+"IDS_REWARD_LOOTBOX_PCL054_LUNARNY_PREM_SLOT_0_VALUABLE_GROUP_1_TITLE_FULL"
+msgstr "IX级战舰"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL054_LUNARNY_PREM_SLOT_0_VALUABLE_GROUP_1_TITLE_SHORT"
+msgstr "IX级"
+
+msgid ""
 "IDS_REWARD_LOOTBOX_PCL054_LUNARNY_PREM_SLOT_0_VALUABLE_GROUP_2_TITLE_FULL"
-msgstr "永久涂装"
+msgstr "VI–VIII级战舰"
 
 msgid ""
 "IDS_REWARD_LOOTBOX_PCL054_LUNARNY_PREM_SLOT_0_VALUABLE_GROUP_2_TITLE_SHORT"
-msgstr "涂装"
+msgstr "VI–VIII级"
+
+msgid "IDS_REWARD_LOOTBOX_PCL054_LUNARNY_PREM_SLOT_1_COMMON_GROUP_TITLE_FULL"
+msgstr " "
+
+msgid "IDS_REWARD_LOOTBOX_PCL054_LUNARNY_PREM_SLOT_1_TITLE_FULL"
+msgstr " "
 
 msgid "IDS_REWARD_LOOTBOX_PCL054_LUNARNY_PREM_TITLE"
 msgstr "红宫"
@@ -138513,7 +139304,7 @@ msgid "IDS_REWARD_LOOTBOX_PCL074_EPICSTD8_SLOT_0_VALUABLE_GROUP_1_TITLE_FULL"
 msgstr "VIII级加值战舰"
 
 msgid "IDS_REWARD_LOOTBOX_PCL074_EPICSTD8_SLOT_0_VALUABLE_GROUP_1_TITLE_SHORT"
-msgstr "VIII级战舰"
+msgstr "VIII级"
 
 msgid "IDS_REWARD_LOOTBOX_PCL074_EPICSTD8_TITLE"
 msgstr "VIII级加值战舰"
@@ -138529,7 +139320,7 @@ msgstr "VIII级加值战舰"
 
 msgid ""
 "IDS_REWARD_LOOTBOX_PCL075_EPICPREM8_SLOT_0_VALUABLE_GROUP_1_TITLE_SHORT"
-msgstr "VIII级战舰"
+msgstr "VIII级"
 
 msgid "IDS_REWARD_LOOTBOX_PCL075_EPICPREM8_TITLE"
 msgstr "VIII级加值战舰·珍藏品"
@@ -140433,7 +141224,7 @@ msgid "IDS_REWARD_LOOTBOX_PCL149_SUBS_EA_SLOT_0_VALUABLE_GROUP_2_TITLE_FULL"
 msgstr "VIII级战舰"
 
 msgid "IDS_REWARD_LOOTBOX_PCL149_SUBS_EA_SLOT_0_VALUABLE_GROUP_2_TITLE_SHORT"
-msgstr "VIII级战舰"
+msgstr "VIII级"
 
 msgid "IDS_REWARD_LOOTBOX_PCL149_SUBS_EA_TITLE"
 msgstr "潜艇"
@@ -142610,11 +143401,11 @@ msgstr "抢先体验战舰"
 
 msgid ""
 "IDS_REWARD_LOOTBOX_PCL240_EARLYACCESS_SLOT_0_VALUABLE_GROUP_1_TITLE_FULL"
-msgstr "VIII级战舰"
+msgstr "超级战舰"
 
 msgid ""
 "IDS_REWARD_LOOTBOX_PCL240_EARLYACCESS_SLOT_0_VALUABLE_GROUP_1_TITLE_SHORT"
-msgstr "VIII级"
+msgstr "超级战舰"
 
 msgid ""
 "IDS_REWARD_LOOTBOX_PCL240_EARLYACCESS_SLOT_0_VALUABLE_GROUP_2_TITLE_FULL"
@@ -142626,11 +143417,11 @@ msgstr "IX级"
 
 msgid ""
 "IDS_REWARD_LOOTBOX_PCL240_EARLYACCESS_SLOT_0_VALUABLE_GROUP_3_TITLE_FULL"
-msgstr "超级战舰"
+msgstr "VIII级战舰"
 
 msgid ""
 "IDS_REWARD_LOOTBOX_PCL240_EARLYACCESS_SLOT_0_VALUABLE_GROUP_3_TITLE_SHORT"
-msgstr "超级战舰"
+msgstr "VIII级"
 
 msgid "IDS_REWARD_LOOTBOX_PCL240_EARLYACCESS_TITLE"
 msgstr "抢先体验"
@@ -143147,6 +143938,168 @@ msgstr "伟大宅邸之赠礼"
 
 msgid "IDS_REWARD_LOOTBOX_PCL254_SECRET_CITY_TITLE_QUOTES"
 msgstr "“伟大宅邸之赠礼”"
+
+msgid "IDS_REWARD_LOOTBOX_PCL255_DOUBLOON_1_SLOT_0_COMMON_GROUP_TITLE_FULL"
+msgstr " "
+
+msgid "IDS_REWARD_LOOTBOX_PCL255_DOUBLOON_1_SLOT_0_TITLE_FULL"
+msgstr "补给箱"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL255_DOUBLOON_1_SLOT_0_VALUABLE_GROUP_1_TITLE_FULL"
+msgstr "补给箱"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL255_DOUBLOON_1_SLOT_0_VALUABLE_GROUP_1_TITLE_SHORT"
+msgstr " "
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL255_DOUBLOON_1_SLOT_0_VALUABLE_GROUP_2_TITLE_FULL"
+msgstr "补给箱"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL255_DOUBLOON_1_SLOT_0_VALUABLE_GROUP_2_TITLE_SHORT"
+msgstr " "
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL255_DOUBLOON_1_SLOT_0_VALUABLE_GROUP_3_TITLE_FULL"
+msgstr "补给箱"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL255_DOUBLOON_1_SLOT_0_VALUABLE_GROUP_3_TITLE_SHORT"
+msgstr " "
+
+msgid "IDS_REWARD_LOOTBOX_PCL255_DOUBLOON_1_TITLE"
+msgstr "贵重货物"
+
+msgid "IDS_REWARD_LOOTBOX_PCL255_DOUBLOON_1_TITLE_QUOTES"
+msgstr "贵重货物"
+
+msgid "IDS_REWARD_LOOTBOX_PCL256_DOUBLOON_2_SLOT_0_COMMON_GROUP_TITLE_FULL"
+msgstr " "
+
+msgid "IDS_REWARD_LOOTBOX_PCL256_DOUBLOON_2_SLOT_0_TITLE_FULL"
+msgstr "金币"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL256_DOUBLOON_2_SLOT_0_VALUABLE_GROUP_1_TITLE_FULL"
+msgstr "10000金币"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL256_DOUBLOON_2_SLOT_0_VALUABLE_GROUP_1_TITLE_SHORT"
+msgstr " "
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL256_DOUBLOON_2_SLOT_0_VALUABLE_GROUP_2_TITLE_FULL"
+msgstr "1000金币"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL256_DOUBLOON_2_SLOT_0_VALUABLE_GROUP_2_TITLE_SHORT"
+msgstr " "
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL256_DOUBLOON_2_SLOT_0_VALUABLE_GROUP_3_TITLE_FULL"
+msgstr "250金币"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL256_DOUBLOON_2_SLOT_0_VALUABLE_GROUP_3_TITLE_SHORT"
+msgstr " "
+
+msgid "IDS_REWARD_LOOTBOX_PCL256_DOUBLOON_2_SLOT_1_COMMON_GROUP_TITLE_FULL"
+msgstr " "
+
+msgid "IDS_REWARD_LOOTBOX_PCL256_DOUBLOON_2_SLOT_1_TITLE_FULL"
+msgstr " "
+
+msgid "IDS_REWARD_LOOTBOX_PCL256_DOUBLOON_2_TITLE"
+msgstr "黄金秘藏"
+
+msgid "IDS_REWARD_LOOTBOX_PCL256_DOUBLOON_2_TITLE_QUOTES"
+msgstr "黄金秘藏"
+
+msgid "IDS_REWARD_LOOTBOX_PCL257_DOUBLOON_3_SLOT_0_COMMON_GROUP_TITLE_FULL"
+msgstr " "
+
+msgid "IDS_REWARD_LOOTBOX_PCL257_DOUBLOON_3_SLOT_0_TITLE_FULL"
+msgstr "金币"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL257_DOUBLOON_3_SLOT_0_VALUABLE_GROUP_1_TITLE_FULL"
+msgstr "50000金币"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL257_DOUBLOON_3_SLOT_0_VALUABLE_GROUP_1_TITLE_SHORT"
+msgstr " "
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL257_DOUBLOON_3_SLOT_0_VALUABLE_GROUP_2_TITLE_FULL"
+msgstr "2500金币"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL257_DOUBLOON_3_SLOT_0_VALUABLE_GROUP_2_TITLE_SHORT"
+msgstr " "
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL257_DOUBLOON_3_SLOT_0_VALUABLE_GROUP_3_TITLE_FULL"
+msgstr "500金币"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL257_DOUBLOON_3_SLOT_0_VALUABLE_GROUP_3_TITLE_SHORT"
+msgstr " "
+
+msgid "IDS_REWARD_LOOTBOX_PCL257_DOUBLOON_3_SLOT_1_COMMON_GROUP_TITLE_FULL"
+msgstr " "
+
+msgid "IDS_REWARD_LOOTBOX_PCL257_DOUBLOON_3_SLOT_1_TITLE_FULL"
+msgstr " "
+
+msgid "IDS_REWARD_LOOTBOX_PCL257_DOUBLOON_3_TITLE"
+msgstr "黄金宝库"
+
+msgid "IDS_REWARD_LOOTBOX_PCL257_DOUBLOON_3_TITLE_QUOTES"
+msgstr "黄金宝库"
+
+msgid "IDS_REWARD_LOOTBOX_PCL258_DOUBLOON_4_SLOT_0_COMMON_GROUP_TITLE_FULL"
+msgstr " "
+
+msgid "IDS_REWARD_LOOTBOX_PCL258_DOUBLOON_4_SLOT_0_TITLE_FULL"
+msgstr "金币"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL258_DOUBLOON_4_SLOT_0_VALUABLE_GROUP_1_TITLE_FULL"
+msgstr "500000金币"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL258_DOUBLOON_4_SLOT_0_VALUABLE_GROUP_1_TITLE_SHORT"
+msgstr " "
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL258_DOUBLOON_4_SLOT_0_VALUABLE_GROUP_2_TITLE_FULL"
+msgstr "15000金币"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL258_DOUBLOON_4_SLOT_0_VALUABLE_GROUP_2_TITLE_SHORT"
+msgstr " "
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL258_DOUBLOON_4_SLOT_0_VALUABLE_GROUP_3_TITLE_FULL"
+msgstr "1500金币"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL258_DOUBLOON_4_SLOT_0_VALUABLE_GROUP_3_TITLE_SHORT"
+msgstr " "
+
+msgid "IDS_REWARD_LOOTBOX_PCL258_DOUBLOON_4_SLOT_1_COMMON_GROUP_TITLE_FULL"
+msgstr " "
+
+msgid "IDS_REWARD_LOOTBOX_PCL258_DOUBLOON_4_SLOT_1_TITLE_FULL"
+msgstr " "
+
+msgid "IDS_REWARD_LOOTBOX_PCL258_DOUBLOON_4_TITLE"
+msgstr "金山"
+
+msgid "IDS_REWARD_LOOTBOX_PCL258_DOUBLOON_4_TITLE_QUOTES"
+msgstr "金山"
 
 msgid "IDS_REWARD_MAP_UNLOCK_DESCRIPTION"
 msgstr "解锁战斗地图“战末湾岸”。"
@@ -144332,6 +145285,9 @@ msgstr "火箭弹"
 msgid "IDS_ROCKETS_AIRSUP"
 msgstr "火箭弹"
 
+msgid "IDS_ROCKETS_PATROL_AIRSUP"
+msgstr "火箭弹"
+
 msgid "IDS_ROCKETS_RELEASED"
 msgstr "火箭弹发射数"
 
@@ -144415,9 +145371,6 @@ msgstr "操舵装置装甲"
 
 msgid "IDS_RUDDERTOP"
 msgstr "操舵装置甲板"
-
-msgid "IDS_RULES_DESCRIPTION_DIVIDED_SHIP_RESTRICTIONS"
-msgstr "该模式将在本赛季开放两次：第一次面向IX–X级战舰，第二次面向VIII–IX级战舰。"
 
 msgid "IDS_RUMBLE"
 msgstr "轰隆隆"
@@ -144747,6 +145700,9 @@ msgid "IDS_SAVE_CHANGES_QUESTION"
 msgstr "保存更改？"
 
 msgid "IDS_SAVE_DOGTAG"
+msgstr "保存"
+
+msgid "IDS_SAVE_EMOJI"
 msgstr "保存"
 
 msgid "IDS_SAVE_PASSWORD"
@@ -145251,7 +146207,7 @@ msgid "IDS_SCENARIO_TARGET_DESCRIPTION"
 msgstr "通过占领关键区域和摧毁敌舰先于敌方团队获得足够积分。"
 
 msgid "IDS_SCENARIO_TASKS_TAB"
-msgstr "任务"
+msgstr "战斗特点"
 
 msgid "IDS_SCENARIO_TRIALS_TEST"
 msgstr "试炼"
@@ -148781,7 +149737,7 @@ msgid "IDS_SHIP_PARAM_AIMING_TIME"
 msgstr "瞄准时间"
 
 msgid "IDS_SHIP_PARAM_AIRSUPPORT"
-msgstr "支援中队"
+msgstr "航空编队"
 
 msgid "IDS_SHIP_PARAM_AIR_DEFENSE"
 msgstr "防空"
@@ -148804,8 +149760,14 @@ msgstr "炸弹类型"
 msgid "IDS_SHIP_PARAM_AIR_SUPPORT_BOMB_PIERCING_HE"
 msgstr "穿甲能力"
 
+msgid "IDS_SHIP_PARAM_AIR_SUPPORT_DAMAGE_DEPTHCHARGE"
+msgstr "深水炸弹空袭"
+
+msgid "IDS_SHIP_PARAM_AIR_SUPPORT_DAMAGE_HE"
+msgstr "高爆炸弹空袭"
+
 msgid "IDS_SHIP_PARAM_AIR_SUPPORT_GROUPS"
-msgstr "支援中队"
+msgstr "航空编队"
 
 msgid "IDS_SHIP_PARAM_AIR_SUPPORT_GROUPS_TOOLTIP_DESCRIPTION"
 msgstr "为战舰提供空中支援的飞机。"
@@ -148831,20 +149793,23 @@ msgstr "装填时间"
 msgid "IDS_SHIP_PARAM_AIR_SUPPORT_SMOKE_PARAMS_TITLE"
 msgstr "机载发烟器"
 
-msgid "IDS_SHIP_PARAM_AIR_SUPPORT_SQUADRONS_DEPTHCHARGE"
+msgid "IDS_SHIP_PARAM_AIR_SUPPORT_SQUADRONS_DAMAGE_DEPTHCHARGE"
 msgstr "深水炸弹（DC）"
+
+msgid "IDS_SHIP_PARAM_AIR_SUPPORT_SQUADRONS_DAMAGE_HE"
+msgstr "高爆炸弹（HE）"
 
 msgid "IDS_SHIP_PARAM_AIR_SUPPORT_SQUADRONS_FIGHTER"
 msgstr "截击机"
 
-msgid "IDS_SHIP_PARAM_AIR_SUPPORT_SQUADRONS_HE"
-msgstr "高爆炸弹（HE）"
+msgid "IDS_SHIP_PARAM_AIR_SUPPORT_SQUADRONS_PATROL_DIVE_HE"
+msgstr "哨戒轰炸机（HE）"
+
+msgid "IDS_SHIP_PARAM_AIR_SUPPORT_SQUADRONS_PATROL_FIGHTER_HE"
+msgstr "哨戒攻击机（HE）"
 
 msgid "IDS_SHIP_PARAM_AIR_SUPPORT_SQUADRONS_SCOUT"
 msgstr "伴航校射侦察机"
-
-msgid "IDS_SHIP_PARAM_AIR_SUPPORT_SQUADRONS_SEAMINE"
-msgstr "雷区"
 
 msgid "IDS_SHIP_PARAM_AIR_SUPPORT_SQUADRONS_SMOKE"
 msgstr "烟幕施放机"
@@ -149143,6 +150108,12 @@ msgstr "深弹"
 msgid "IDS_SHIP_PARAM_DEPTH_CHARGE_BLOW_TIME"
 msgstr "引爆时间"
 
+msgid "IDS_SHIP_PARAM_DEPTH_CHARGE_BURN_PROB"
+msgstr "造成火灾的几率"
+
+msgid "IDS_SHIP_PARAM_DEPTH_CHARGE_FLOOD_PROB"
+msgstr "造成进水的几率"
+
 msgid "IDS_SHIP_PARAM_DEPTH_CHARGE_GUNS_COUNT"
 msgstr "反潜炮座数"
 
@@ -149398,6 +150369,9 @@ msgstr "水雷数量"
 msgid "IDS_SHIP_PARAM_MINES_DAMAGE"
 msgstr "水雷伤害"
 
+msgid "IDS_SHIP_PARAM_MINES_FLOOD_PROB"
+msgstr "造成进水的几率"
+
 msgid "IDS_SHIP_PARAM_MISSILES_ALPHA_CHARGES"
 msgstr "自导导弹"
 
@@ -149567,7 +150541,7 @@ msgid "IDS_SHIP_PARAM_PRIORITY_SECTOR"
 msgstr "优先区域"
 
 msgid "IDS_SHIP_PARAM_PTZDAMAGEPROB"
-msgstr "防雷鼓包提供的伤害减免率"
+msgstr "防雷鼓包 (TP)"
 
 msgid "IDS_SHIP_PARAM_PTZFLOODPROB"
 msgstr "防雷鼓包对进水风险的降低"
@@ -149833,6 +150807,9 @@ msgstr "鱼雷触发距离"
 msgid "IDS_SHIP_PARAM_SQUADRON_TORPEDO_DAMAGE"
 msgstr "鱼雷最大伤害"
 
+msgid "IDS_SHIP_PARAM_SQUADRON_TORPEDO_FLOOD_PROB"
+msgstr "造成进水的几率"
+
 msgid "IDS_SHIP_PARAM_SQUADRON_TORPEDO_SPEED"
 msgstr "机载鱼雷航速"
 
@@ -149946,6 +150923,9 @@ msgstr "无法在最大深度发射"
 
 msgid "IDS_SHIP_PARAM_TORPEDO_DRUM_SHOT_DELAY"
 msgstr "单枚鱼雷装填间隔"
+
+msgid "IDS_SHIP_PARAM_TORPEDO_FLOOD_PROB"
+msgstr "造成进水的几率"
 
 msgid "IDS_SHIP_PARAM_TORPEDO_GUN"
 msgstr "鱼雷发射管"
@@ -150274,9 +151254,6 @@ msgstr "战舰已可研发"
 
 msgid "IDS_SHIP_RENT_CREW_HINT"
 msgstr "租用期为%(_timeLeft)s的战舰指挥官"
-
-msgid "IDS_SHIP_RENT_TIME_IS_UP_TOOLTIP"
-msgstr "此战舰将在您离开战斗，或将状态设置为“未准备”时被收回"
 
 msgid "IDS_SHIP_RENT_UNTIL_ZERO"
 msgstr "战舰租用期即将结束"
@@ -150622,12 +151599,6 @@ msgstr "深水炸弹"
 
 msgid "IDS_SHOOT_DEPTH_CHARGES_PREF_TOOLTIP_DESCRIPTION"
 msgstr "发射深水炸弹。"
-
-msgid "IDS_SHOOT_MANUAL_AIR_DEFENSE"
-msgstr "防空弹幕"
-
-msgid "IDS_SHOOT_MANUAL_AIR_DEFENSE_PREF_TOOLTIP_DESCRIPTION"
-msgstr "启用防空弹幕。"
 
 msgid "IDS_SHOOT_SHIFT_BONUS_CHANGED"
 msgstr "情报欺诈专家技能已激活"
@@ -151037,7 +152008,7 @@ msgid "IDS_SKILL_DESC_AA_PRIORITYSECTOR_DAMAGE_CONSTANT"
 msgstr "在面对敌机方向时，按下[CMD_SET_PRIORITY_SECTOR]选定优先区域。"
 
 msgid "IDS_SKILL_DESC_AA_PRIORITYSECTOR_DAMAGE_CONSTANT_OVERRIDE_FOR_WEB"
-msgstr "提升防空炮和支援中队的属性。"
+msgstr "提升防空炮和航空编队的属性。"
 
 msgid "IDS_SKILL_DESC_ACOUSTIC_SPECIALIST"
 msgstr " "
@@ -151100,7 +152071,7 @@ msgid "IDS_SKILL_DESC_DEFENCE_UW"
 msgstr " "
 
 msgid "IDS_SKILL_DESC_DEFENSE_CRIT_PROBABILITY"
-msgstr "降低主炮塔、中口径炮塔、鱼雷发射管、操舵装置和引擎瘫痪的风险。"
+msgstr "降低主炮塔、中口径炮塔、鱼雷发射管、声呐、操舵装置和引擎瘫痪的风险。"
 
 msgid "IDS_SKILL_DESC_DEFENSE_HP"
 msgstr " "
@@ -152217,6 +153188,9 @@ msgstr "Fredrik Henrik af Chapman"
 
 msgid "IDS_SOUND_MOD_HANDZO"
 msgstr "结城玉露"
+
+msgid "IDS_SOUND_MOD_HARALD_LEGEND"
+msgstr "哈拉尔·哈德拉达"
 
 msgid "IDS_SOUND_MOD_HIGHSCHOOLFLEET_AKENO_MASHIRO"
 msgstr "HSF岬明乃"
@@ -153443,8 +154417,8 @@ msgstr "当前无法命令中队返航"
 msgid "IDS_SQUADRON_CANT_SWITCH_TO_SHIP"
 msgstr "当前无法返回航空母舰"
 
-msgid "IDS_SQUADRON_SUPPORT"
-msgstr "支援中队"
+msgid "IDS_SQUADRON_TARGET_ALERT"
+msgstr "被哨戒中队锁定"
 
 msgid "IDS_SSCASEMATE"
 msgstr "外板"
@@ -153566,6 +154540,9 @@ msgstr "在战舰上安装至少1个升级品并加入战斗"
 msgid "IDS_SSE_CONDITIONS_BATTLE_WITH_MODERNIZATION_SHORT"
 msgstr "安装升级品并加入战斗"
 
+msgid "IDS_SSE_CONDITIONS_CAMOBOOST_USED_HEADER"
+msgstr "在战斗中使用经济加成"
+
 msgid "IDS_SSE_CONDITIONS_COMPLETE_CHAIN_SHORT"
 msgstr "完成任务链"
 
@@ -153626,6 +154603,18 @@ msgstr "获得勋带"
 msgid "IDS_SSE_CONDITIONS_GO_INTO_BATTLE_SHORT"
 msgstr "加入战斗"
 
+msgid "IDS_SSE_CONDITIONS_INFOTIP_TITLE_CREW"
+msgstr "指挥官"
+
+msgid "IDS_SSE_CONDITIONS_INFOTIP_TITLE_CURRENCY"
+msgstr "资源"
+
+msgid "IDS_SSE_CONDITIONS_INFOTIP_TITLE_LOOTBOX"
+msgstr "补给箱"
+
+msgid "IDS_SSE_CONDITIONS_INFOTIP_TITLE_SHIP"
+msgstr "战舰"
+
 msgid "IDS_SSE_CONDITIONS_IN_DIVISION_MEMBER_TYPE_ANY"
 msgstr "（与其他玩家组成小队战斗）"
 
@@ -153647,11 +154636,20 @@ msgstr "在战舰上安装涂装"
 msgid "IDS_SSE_CONDITIONS_IS_CLAN_APPLY"
 msgstr "加入军团"
 
+msgid "IDS_SSE_CONDITIONS_IS_CREW_RECEIVED_HEADER"
+msgstr "获取指挥官"
+
 msgid "IDS_SSE_CONDITIONS_IS_DECAL_INSTALLED"
 msgstr "在战舰上安装贴花"
 
+msgid "IDS_SSE_CONDITIONS_IS_DECAL_RECEIVED_HEADER"
+msgstr "获取贴花"
+
 msgid "IDS_SSE_CONDITIONS_IS_ECOBOOST_INSTALLED"
 msgstr "在战舰上安装经济加成"
+
+msgid "IDS_SSE_CONDITIONS_IS_ECOBOOST_RECEIVED_HEADER"
+msgstr "获取经济加成"
 
 msgid "IDS_SSE_CONDITIONS_IS_FREE_XP_EXPLORE"
 msgstr "用全局经验研发战舰或配件"
@@ -153659,8 +154657,32 @@ msgstr "用全局经验研发战舰或配件"
 msgid "IDS_SSE_CONDITIONS_IS_INVOICE_SELL"
 msgstr "出售价值%(count)s银币的物品"
 
+msgid "IDS_SSE_CONDITIONS_IS_LOOTBOX_OPEN_HEADER"
+msgstr "打开补给箱"
+
 msgid "IDS_SSE_CONDITIONS_IS_MODERNIZATION_INSTALLED"
 msgstr "在战舰上安装升级品"
+
+msgid "IDS_SSE_CONDITIONS_IS_MODERNIZATION_RECEIVED_HEADER"
+msgstr "获取升级品"
+
+msgid "IDS_SSE_CONDITIONS_IS_MONEY_RECEIVED_HEADER"
+msgstr "获取并消耗资源"
+
+msgid "IDS_SSE_CONDITIONS_IS_MONEY_RECEIVED_MULTI"
+msgstr "获得列表中的%(count)s单位任意资源"
+
+msgid "IDS_SSE_CONDITIONS_IS_MONEY_RECEIVED_SINGLE"
+msgstr "获取资源："
+
+msgid "IDS_SSE_CONDITIONS_IS_MONEY_SPENT_HEADER"
+msgstr "获取并消耗资源"
+
+msgid "IDS_SSE_CONDITIONS_IS_MONEY_SPENT_MULTI"
+msgstr "消耗列表中的%(count)s单位任意资源"
+
+msgid "IDS_SSE_CONDITIONS_IS_MONEY_SPENT_SINGLE"
+msgstr "消耗资源："
 
 msgid "IDS_SSE_CONDITIONS_IS_MY_CREW_SKILL_LEARNED"
 msgstr "学习指挥官技能"
@@ -153671,8 +154693,29 @@ msgstr "（驾驶%(level)s%(nation)s%(shipClass)s）"
 msgid "IDS_SSE_CONDITIONS_IS_MY_SHIP_UPGRADEABLE"
 msgstr "（驾驶%(level)s%(nation)s可研发%(shipClass)s）"
 
+msgid "IDS_SSE_CONDITIONS_IS_PERMOFLAGE_RECEIVED_HEADER"
+msgstr "获取涂装"
+
+msgid "IDS_SSE_CONDITIONS_IS_SHIP_EXPLORED_CONCRETE_SINGLE"
+msgstr "研发战舰"
+
+msgid "IDS_SSE_CONDITIONS_IS_SHIP_EXPLORED_HEADER"
+msgstr "研发战舰"
+
+msgid "IDS_SSE_CONDITIONS_IS_SHIP_RECEIVED_CONCRETE_SINGLE"
+msgstr "获取战舰："
+
+msgid "IDS_SSE_CONDITIONS_IS_SHIP_RECEIVED_HEADER"
+msgstr "获取战舰"
+
 msgid "IDS_SSE_CONDITIONS_IS_SIGNALS_INSTALLED"
 msgstr "在战舰上安装信号旗"
+
+msgid "IDS_SSE_CONDITIONS_IS_SIGNALS_RECEIVED_HEADER"
+msgstr "获取信号旗"
+
+msgid "IDS_SSE_CONDITIONS_IS_SLOT_RECEIVED_HEADER"
+msgstr "获取空位"
 
 msgid "IDS_SSE_CONDITIONS_KILL_SHIP_BY_ALL_MISSILES"
 msgstr "舰载导弹"
@@ -153781,6 +154824,9 @@ msgstr "在%(level)s%(nation)s%(shipClass)s上造成1次进水"
 
 msgid "IDS_SSE_CONDITIONS_SHIP_START_FLOOD_SHORT"
 msgstr "造成进水"
+
+msgid "IDS_SSE_CONDITIONS_SIGNALS_USED_HEADER"
+msgstr "在战斗中使用信号旗"
 
 msgid "IDS_SSE_CONDITIONS_SPOT_PLANES_SHORT"
 msgstr "率先发现敌机"
@@ -154195,6 +155241,9 @@ msgstr "对所有玩家开放的作战任务，以及个人作战任务。"
 
 msgid "IDS_SSE_TAG_INFO_REFRESHABLE"
 msgstr "定期更新的作战任务。"
+
+msgid "IDS_SSE_TASKS"
+msgstr "优先任务"
 
 msgid "IDS_SSE_TASK_RESTRICTIONS"
 msgstr "完成条件"
@@ -154648,6 +155697,9 @@ msgstr "选择战略行动以开始接收任务"
 msgid "IDS_STRATEGIC_ACTIONS_TASK"
 msgstr "任务"
 
+msgid "IDS_STRATEGIC_ACTIONS_TASKS"
+msgstr "战略行动"
+
 msgid "IDS_STRATEGIC_ACTIONS_TASK_CURRENT"
 msgstr "当前任务"
 
@@ -154701,9 +155753,6 @@ msgstr "完成奖励"
 
 msgid "IDS_STRATEGIC_ACTIONS_TERRITORY_TASKS_TOOLTIP_POINTS_SINGLE"
 msgstr "达成条件奖励"
-
-msgid "IDS_STRATEGIC_ACTIONS_TERRITORY_TASKS_TOOLTIP_TITLE_SECONDARY"
-msgstr "获得积分"
 
 msgid "IDS_STRATEGIC_ACTIONS_TOOLTIP_TILL_NEXT_REWARD"
 msgstr "距离下一个奖励："
@@ -154941,6 +155990,9 @@ msgstr "版块将开放：%(timeLeft)s"
 
 msgid "IDS_SUBST_NTH_RANKED_SEASON_STARTS_IN"
 msgstr "距离第%(_seasonId)s赛季开始还有：%(_timeTillStart)s"
+
+msgid "IDS_SUBST_QUESTS_TIMER_TILL_END"
+msgstr "距离活动结束还剩：%(_timeLeft)s"
 
 msgid "IDS_SUBST_RANKED_SEASON_ENDS_IN"
 msgstr "距离当前赛季结束还剩：%(_timeLeft)s"
@@ -155196,7 +156248,7 @@ msgid "IDS_SUSPENDED_PLAYER_NAME"
 msgstr "已删除的账户"
 
 msgid "IDS_SVP_NOMINATION"
-msgstr "最佳败者"
+msgstr "败方MVP"
 
 msgid "IDS_SVP_NOMINATION_DESC"
 msgstr "在自己的团队中获得了最多的基础经验"
@@ -155430,6 +156482,24 @@ msgstr "摧毁战舰数"
 msgid "IDS_SYS_MSG_BATTLE_STATS_TAKEN_TILL_BATTLE"
 msgstr "战斗收益"
 
+msgid "IDS_SYS_MSG_BETTING_CLAIMED"
+msgstr "完成挑战的奖励"
+
+msgid "IDS_SYS_MSG_BETTING_COMPLETED"
+msgstr "挑战已完成"
+
+msgid "IDS_SYS_MSG_BETTING_FAILED"
+msgstr "挑战条件未达成"
+
+msgid "IDS_SYS_MSG_BETTING_FAILED_DESCRIPTION"
+msgstr "完成挑战的尝试次数已用尽"
+
+msgid "IDS_SYS_MSG_BETTING_SKIPPED"
+msgstr "完成挑战的尝试已结束"
+
+msgid "IDS_SYS_MSG_BETTING_SKIPPED_DESCRIPTION"
+msgstr "挑战进度已重置"
+
 msgid "IDS_SYS_MSG_BET_CANCELED"
 msgstr "已取消出价"
 
@@ -155450,6 +156520,9 @@ msgstr "购买"
 
 msgid "IDS_SYS_MSG_BOUGHT_BARRACKS_SPACE"
 msgstr "已购买预备队空位"
+
+msgid "IDS_SYS_MSG_BOUGHT_BETTING"
+msgstr "挑战已购买"
 
 msgid "IDS_SYS_MSG_BOUGHT_BP_POINTS"
 msgstr "已购买战斗通行证点数"
@@ -155496,6 +156569,9 @@ msgstr "已购买精英指挥官经验"
 msgid "IDS_SYS_MSG_BOUGHT_ELITE_CREW_BOOK"
 msgstr "已购买精英指挥官教材"
 
+msgid "IDS_SYS_MSG_BOUGHT_EMOJI_PACK"
+msgstr "已购买表情包"
+
 msgid "IDS_SYS_MSG_BOUGHT_ENSIGN"
 msgstr "已购买旗帜"
 
@@ -155509,7 +156585,7 @@ msgid "IDS_SYS_MSG_BOUGHT_EVENTUM_2"
 msgstr "已购买新年证书"
 
 msgid "IDS_SYS_MSG_BOUGHT_EVENTUM_3"
-msgstr "已购买赛博代币"
+msgstr "已购买欧洲代币"
 
 msgid "IDS_SYS_MSG_BOUGHT_EVENTUM_4"
 msgstr "已购买古罗斯代币"
@@ -155773,7 +156849,7 @@ msgid "IDS_SYS_MSG_DENUNCIATIONS_ACCEPTED"
 msgstr "举报已发送！"
 
 msgid "IDS_SYS_MSG_DIGEST_SCREEN"
-msgstr "欢迎回来！"
+msgstr "摘要"
 
 msgid "IDS_SYS_MSG_DISMISSED_DIVISION"
 msgstr "已解散小队"
@@ -155941,12 +157017,6 @@ msgstr "“卢科莫里保卫战”活动等级已提升"
 msgid "IDS_SYS_MSG_META_EVENT_THRESHOLD_REWARD"
 msgstr "“卢科莫里保卫战”活动奖励"
 
-msgid "IDS_SYS_MSG_NEWBIE_PROGRESSION_REWARDED"
-msgstr "海军课程等级已提升"
-
-msgid "IDS_SYS_MSG_NEWBIE_QUEST_REWARDED"
-msgstr "已完成海军课程任务"
-
 msgid "IDS_SYS_MSG_NEW_BATTLEPASS_LEVEL_REACHED"
 msgstr "已解锁新的战斗通行证等级"
 
@@ -156001,6 +157071,18 @@ msgstr "新闻"
 msgid "IDS_SYS_MSG_PROMO_SCREEN_NOT_AVAILABLE"
 msgstr "没有可查看的新闻"
 
+msgid "IDS_SYS_MSG_QUESTS_PROGRESSION_REWARDED_DEFAULT"
+msgstr "已完成海军课程关卡"
+
+msgid "IDS_SYS_MSG_QUESTS_PROGRESSION_REWARDED_EVENT"
+msgstr "已推进“%(_title)s”活动等级"
+
+msgid "IDS_SYS_MSG_QUEST_REWARDED_DEFAULT"
+msgstr "海军课程任务已完成"
+
+msgid "IDS_SYS_MSG_QUEST_REWARDED_EVENT"
+msgstr "已获得完成作战任务的奖励"
+
 msgid "IDS_SYS_MSG_RANK_REMAINING_REWARDS"
 msgstr "达到排位等级奖励"
 
@@ -156018,6 +157100,9 @@ msgstr "已获得收藏"
 
 msgid "IDS_SYS_MSG_RECEIVED_BARRACKS_SPACE"
 msgstr "已获得预备队位置"
+
+msgid "IDS_SYS_MSG_RECEIVED_BETTING"
+msgstr "已获得挑战"
 
 msgid "IDS_SYS_MSG_RECEIVED_BP_POINTS"
 msgstr "已获得战斗通行证点数"
@@ -156067,6 +157152,9 @@ msgstr "已获得精英指挥官经验"
 msgid "IDS_SYS_MSG_RECEIVED_ELITE_CREW_BOOK"
 msgstr "已获得精英指挥官教材"
 
+msgid "IDS_SYS_MSG_RECEIVED_EMOJI_PACK"
+msgstr "已获得表情包"
+
 msgid "IDS_SYS_MSG_RECEIVED_ENSIGN"
 msgstr "已获得旗帜"
 
@@ -156080,7 +157168,7 @@ msgid "IDS_SYS_MSG_RECEIVED_EVENTUM_2"
 msgstr "已获得新年证书"
 
 msgid "IDS_SYS_MSG_RECEIVED_EVENTUM_3"
-msgstr "已获得赛博代币"
+msgstr "已获得欧洲代币"
 
 msgid "IDS_SYS_MSG_RECEIVED_EVENTUM_4"
 msgstr "已获得古罗斯代币"
@@ -156375,6 +157463,9 @@ msgstr "已领取货舱奖励"
 msgid "IDS_SYS_MSG_SOLD"
 msgstr "出售"
 
+msgid "IDS_SYS_MSG_SOLD_BETTING"
+msgstr "挑战已出售"
+
 msgid "IDS_SYS_MSG_SOLD_CAMOBOOST"
 msgstr "已出售经济加成"
 
@@ -156504,6 +157595,12 @@ msgstr "“最终兵器：隔离”活动等级已提升"
 msgid "IDS_SYS_MSG_WAFFENTRAGER_THRESHOLD_REWARDS"
 msgstr "“最终兵器：隔离”活动奖励"
 
+msgid "IDS_SYS_MSG_WEB_BROWSER_ERROR_COMMON_DESCRIPTION"
+msgstr "发生错误。请稍后重试。"
+
+msgid "IDS_SYS_MSG_WEB_BROWSER_ERROR_COMMON_HEADER"
+msgstr "错误"
+
 msgid "IDS_SYS_MSG_WRITTEN_OFF"
 msgstr "物品已扣除"
 
@@ -156561,6 +157658,9 @@ msgstr "精英指挥官经验已扣除"
 msgid "IDS_SYS_MSG_WRITTEN_OFF_ELITE_CREW_BOOK"
 msgstr "精英指挥官教材已扣除"
 
+msgid "IDS_SYS_MSG_WRITTEN_OFF_EMOJI_PACK"
+msgstr "表情包已移除"
+
 msgid "IDS_SYS_MSG_WRITTEN_OFF_ENSIGN"
 msgstr "旗帜已扣除"
 
@@ -156574,7 +157674,7 @@ msgid "IDS_SYS_MSG_WRITTEN_OFF_EVENTUM_2"
 msgstr "新年证书已扣除"
 
 msgid "IDS_SYS_MSG_WRITTEN_OFF_EVENTUM_3"
-msgstr "赛博代币已扣除"
+msgstr "欧洲代币已扣除"
 
 msgid "IDS_SYS_MSG_WRITTEN_OFF_EVENTUM_4"
 msgstr "古罗斯代币已扣除"
@@ -156836,6 +157936,9 @@ msgstr "被水雷命中的次数和受到的伤害"
 
 msgid "IDS_TAKEN_OTHER_HINT"
 msgstr "受到火灾、进水与冲撞造成的伤害"
+
+msgid "IDS_TAKEN_PATROL_AIRSUP_HINT"
+msgstr "受到的哨戒中队伤害"
 
 msgid "IDS_TAKEN_ROCKETS_HINT"
 msgstr "被火箭弹命中次数和受到的伤害"
@@ -157136,6 +158239,12 @@ msgstr ""
 "<p>每场战斗仅可激活一次，需使用主炮、中口径炮或副炮对敌舰造成200次命中。</p><p class=\"p_spacing\"> "
 "</p><p>三种武器的命中次数将合并计算。</p>"
 
+msgid "IDS_TALENT_PWW010_DAMAGE_27"
+msgstr "连射大师"
+
+msgid "IDS_TALENT_PWW010_DAMAGE_27_DESCRIPTION"
+msgstr "战舰具备连发射击能力且承受2000000点潜在伤害时触发，单场战斗中可触发1次。"
+
 msgid "IDS_TALENT_PWW010_RIBBONS_11"
 msgstr "鱼雷专家"
 
@@ -157147,6 +158256,24 @@ msgstr "防空炮专家"
 
 msgid "IDS_TALENT_PWW010_RIBBONS_16_DESCRIPTION"
 msgstr "击落20架敌机后激活，每场战斗仅可激活一次。"
+
+msgid "IDS_TALENT_PWW013_DAMAGE_23"
+msgstr "战斗狂热"
+
+msgid "IDS_TALENT_PWW013_DAMAGE_23_DESCRIPTION"
+msgstr "每使用主炮造成85000点伤害时触发1次，单场战斗中可触发2次。"
+
+msgid "IDS_TALENT_PWW013_RIBBONS_10"
+msgstr "战斗战利品"
+
+msgid "IDS_TALENT_PWW013_RIBBONS_10_DESCRIPTION"
+msgstr "获得3枚摧毁或协助摧毁勋带时触发，单场战斗中可触发1次。"
+
+msgid "IDS_TALENT_PWW013_RIBBONS_26"
+msgstr "突袭专家"
+
+msgid "IDS_TALENT_PWW013_RIBBONS_26_DESCRIPTION"
+msgstr "战舰具备部署高爆炸弹空袭能力，且获得12枚“造成火灾”勋带时触发，单场战斗中可触发1次。"
 
 msgid "IDS_TALENT_PXW172_DAMAGE_8_20_21"
 msgstr "精力充沛"
@@ -157316,8 +158443,17 @@ msgstr "请选择合适的战斗模式"
 msgid "IDS_TASK_UNSUITABLE_BATTLE_AND_SHIP"
 msgstr "请选择合适的战斗模式及战舰"
 
+msgid "IDS_TASK_UNSUITABLE_BATTLE_AND_SHIP_IN_BATTLE"
+msgstr "无法使用所选战舰在此战斗模式中完成"
+
+msgid "IDS_TASK_UNSUITABLE_BATTLE_IN_BATTLE"
+msgstr "无法在此战斗模式中完成"
+
 msgid "IDS_TASK_UNSUITABLE_SHIP"
 msgstr "请选择合适的战舰"
+
+msgid "IDS_TASK_UNSUITABLE_SHIP_IN_BATTLE"
+msgstr "无法使用所选战舰完成"
 
 msgid "IDS_TASK_UPPER"
 msgstr "任务"
@@ -157365,7 +158501,7 @@ msgid "IDS_TEAM_STRUCTURE"
 msgstr "团队成员"
 
 msgid "IDS_TEAM_TASKS"
-msgstr "任务"
+msgstr "战斗特点"
 
 msgid "IDS_TELEGRAPH_ANGLE_0"
 msgstr "0"
@@ -158968,7 +160104,7 @@ msgid "IDS_TITLE_PCM086_AUTONOMY_MOD_II"
 msgstr "下潜能力修改型2"
 
 msgid "IDS_TITLE_PCM087_AIRSUPPORT_MOD_I"
-msgstr "中队维护系统"
+msgstr "航空编队维护系统"
 
 msgid "IDS_TITLE_PCM088_AIRSUPPORT_MOD_II"
 msgstr "反潜机修改型2"
@@ -159211,20 +160347,23 @@ msgstr "添加战舰以进行对比"
 msgid "IDS_TOOLTIP_AIR_DEFENSE"
 msgstr "反映战舰防空能力的参数"
 
-msgid "IDS_TOOLTIP_AIR_SUPPORT_SQUADRONS_DEPTHCHARGE"
+msgid "IDS_TOOLTIP_AIR_SUPPORT_SQUADRONS_DAMAGE_DEPTHCHARGE"
+msgstr "中队"
+
+msgid "IDS_TOOLTIP_AIR_SUPPORT_SQUADRONS_DAMAGE_HE"
 msgstr "中队"
 
 msgid "IDS_TOOLTIP_AIR_SUPPORT_SQUADRONS_FIGHTER"
 msgstr "支援中队"
 
-msgid "IDS_TOOLTIP_AIR_SUPPORT_SQUADRONS_HE"
-msgstr "中队"
+msgid "IDS_TOOLTIP_AIR_SUPPORT_SQUADRONS_PATROL_DIVE_HE"
+msgstr "哨戒中队"
+
+msgid "IDS_TOOLTIP_AIR_SUPPORT_SQUADRONS_PATROL_FIGHTER_HE"
+msgstr "哨戒中队"
 
 msgid "IDS_TOOLTIP_AIR_SUPPORT_SQUADRONS_SCOUT"
 msgstr "支援中队"
-
-msgid "IDS_TOOLTIP_AIR_SUPPORT_SQUADRONS_SEAMINE"
-msgstr "中队"
 
 msgid "IDS_TOOLTIP_AIR_SUPPORT_SQUADRONS_SMOKE"
 msgstr "支援中队"
@@ -159293,7 +160432,7 @@ msgid "IDS_TOOLTIP_AVA_EVENT_DUE_DATES"
 msgstr "争霸赛时间：%(_formattedAvaStartTime)s - %(_formattedAvaFinishTime)s"
 
 msgid "IDS_TOOLTIP_AVIATION"
-msgstr "反映此战舰飞机编制规模的参数"
+msgstr "反映此战舰航空编队规模的参数"
 
 msgid "IDS_TOOLTIP_AXIS_LASER_MAX_DIST"
 msgstr "激光最大作用范围"
@@ -159464,6 +160603,12 @@ msgstr "反映战舰反潜能力的参数。"
 
 msgid "IDS_TOOLTIP_DEPTH_CHARGE_BLOW_TIME"
 msgstr "深水炸弹自动引爆的时间"
+
+msgid "IDS_TOOLTIP_DEPTH_CHARGE_BURN_PROB"
+msgstr "命中时造成火灾的概率。"
+
+msgid "IDS_TOOLTIP_DEPTH_CHARGE_FLOOD_PROB"
+msgstr "命中时造成进水的概率。"
 
 msgid "IDS_TOOLTIP_DEPTH_CHARGE_MAX_BOMB_DAMAGE"
 msgstr "深水炸弹最大伤害。"
@@ -159663,7 +160808,7 @@ msgid "IDS_TOOLTIP_PROFILE"
 msgstr "您自加入游戏以来所有战斗结果和成就的汇总。"
 
 msgid "IDS_TOOLTIP_PTZDAMAGEPROB"
-msgstr "降低防雷鼓包被鱼雷/水雷击中时战舰所受到的伤害"
+msgstr "防雷鼓包位于战舰中部。击中受保护区域时，鱼雷造成的伤害和引发进水的风险均被降低。"
 
 msgid "IDS_TOOLTIP_PTZFLOODPROB"
 msgstr "降低防雷鼓包被鱼雷/水雷击中时战舰进水的风险"
@@ -161469,8 +162614,8 @@ msgstr "每天最多可赚取3个每日补给箱。"
 msgid "IDS_UNLOCKS_7"
 msgstr "在兵工厂购买新物品。"
 
-msgid "IDS_UNLOCKS_9"
-msgstr "完成作战任务，获取珍贵奖励。"
+msgid "IDS_UNLOCKS_908"
+msgstr "完成作战任务，获得珍贵的奖励。"
 
 msgid "IDS_UNLOCKS_DESCRIPTION_11"
 msgstr ""
@@ -161590,10 +162735,10 @@ msgstr ""
 "class=\"p_spacing\"> </p><p>在兵工厂中，您也可以购买金币、加值账号天数，以及更多物品。</p><p "
 "class=\"p_spacing\"> </p><p>点击<b>兵工厂</b>标签即可进入兵工厂。</p>"
 
-msgid "IDS_UNLOCKS_DESCRIPTION_9"
+msgid "IDS_UNLOCKS_DESCRIPTION_908"
 msgstr ""
-"<p>完成作战任务即可获取珍贵奖励。</p><p class=\"p_spacing\"> "
-"</p><p>请前往“活动”分页中的“作战任务”界面查看可用任务列表。</p>"
+"<p>完成作战任务并获得珍贵奖励。</p><p class=\"p_spacing\"> "
+"</p><p>要查看可用任务列表，请转到“活动”分页，然后转到“作战任务”界面。</p>"
 
 msgid "IDS_UNLOCKS_LEVEL_UP_11"
 msgstr "<body>您现在可以安装<br/><h3>经济加成</h3></body>"
@@ -161646,7 +162791,7 @@ msgstr "<body>您现在可以开启<br/><h3>补给箱</h3></body>"
 msgid "IDS_UNLOCKS_LEVEL_UP_7"
 msgstr "<body>您现在可以进入<br/><h3>兵工厂</h3></body>"
 
-msgid "IDS_UNLOCKS_LEVEL_UP_9"
+msgid "IDS_UNLOCKS_LEVEL_UP_908"
 msgstr "<body>您已解锁<br/><h3>作战任务</h3></body>"
 
 msgid "IDS_UNLOCKS_TITLE_11"
@@ -161700,7 +162845,7 @@ msgstr "补给箱"
 msgid "IDS_UNLOCKS_TITLE_7"
 msgstr "兵工厂"
 
-msgid "IDS_UNLOCKS_TITLE_9"
+msgid "IDS_UNLOCKS_TITLE_908"
 msgstr "作战任务"
 
 msgid "IDS_UNLOCK_ADDITIONAL_SKILL_SET_BUTTON_LABEL"
@@ -163444,15 +164589,6 @@ msgstr "前往“作战任务与进度”界面"
 msgid "IDS_WT_PROGRESS_TOOLTIP_STATUS_WARNING"
 msgstr "出战所需的激活密钥不足"
 
-msgid "IDS_WT_REWARDS_CONTAINER_TOOLTIP_STATUS_CLAIM_REWARDS"
-msgstr "点击“领取奖励”以获得奖励"
-
-msgid "IDS_WT_REWARDS_CONTAINER_TOOLTIP_STATUS_NOT_CLAIMED"
-msgstr "您将可以从两种奖励中选择一种"
-
-msgid "IDS_WT_REWARDS_CONTAINER_TOOLTIP_TITLE"
-msgstr "选择奖励"
-
 msgid "IDS_WT_TAGS_BOTOMANCER_CAN_SUMMON_AUTOMATONS"
 msgstr "可召唤无人舰，其将协助战斗并为战舰提供增益"
 
@@ -163609,9 +164745,6 @@ msgstr "您可以调整您战舰的配置。"
 msgid "IDS_YOU_MOVED_INTO_SPECTATORS_MODE"
 msgstr "无友军战舰存活。您已进入观战模式。"
 
-msgid "IDS_YOU_MOVED_INTO_SPECTATORS_MODE_KEY_BATTLE"
-msgstr "您的战斗结束了。您已进入观战模式。"
-
 msgid "IDS_YOU_SENT_TOO_MANY_INVITES"
 msgstr "您已送出了过多的邀请。"
 
@@ -163638,6 +164771,9 @@ msgstr "尤里·沃罗比耶夫"
 
 msgid "IDS_YU_CHENG"
 msgstr "玉成"
+
+msgid "IDS_ZARREN_ANIME"
+msgstr "扎伦"
 
 msgid "IDS_ZERO_CONSUMABLES_INFO"
 msgstr "受指挥官技能或升级品影响，消耗品数量已减少"
@@ -164177,10 +165313,6 @@ msgid "IDS_PL_RANK_STARS"
 msgid_plural "IDS_PL_RANK_STARS"
 msgstr[0] "%s星"
 
-msgid "IDS_PL_RENT_STATUS_TIME_LEFT"
-msgid_plural "IDS_PL_RENT_STATUS_TIME_LEFT"
-msgstr[0] "距离租用期结束还剩：%(_days)d天"
-
 msgid "IDS_PL_REWARD"
 msgid_plural "IDS_PL_REWARD"
 msgstr[0] "<body>以及另外<h3>%(rewardCount)s个</h3>奖励</body>"
@@ -164225,6 +165357,10 @@ msgid "IDS_PL_SLOTS"
 msgid_plural "IDS_PL_SLOTS"
 msgstr[0] "船位"
 
+msgid "IDS_PL_SLOTS_QUOTES"
+msgid_plural "IDS_PL_SLOTS_QUOTES"
+msgstr[0] "空位"
+
 msgid "IDS_PL_SQUADRONS"
 msgid_plural "IDS_PL_SQUADRONS"
 msgstr[0] "中队"
@@ -164244,6 +165380,14 @@ msgstr[0] "%(count)s个荣誉成就"
 msgid "IDS_PL_SSE_CONDITIONS_BATTLE_ACHIEVEMENTS_ANY"
 msgid_plural "IDS_PL_SSE_CONDITIONS_BATTLE_ACHIEVEMENTS_ANY"
 msgstr[0] "获得%(count)s个成就"
+
+msgid "IDS_PL_SSE_CONDITIONS_CAMOBOOST_USED_DEFAULT"
+msgid_plural "IDS_PL_SSE_CONDITIONS_CAMOBOOST_USED_DEFAULT"
+msgstr[0] "在战斗中使用%(count)s个任意经济加成"
+
+msgid "IDS_PL_SSE_CONDITIONS_CAMOBOOST_USED_RARITIES"
+msgid_plural "IDS_PL_SSE_CONDITIONS_CAMOBOOST_USED_RARITIES"
+msgstr[0] "在战斗中使用%(count)s个%(rarities)s经济加成"
 
 msgid "IDS_PL_SSE_CONDITIONS_COMPLETE_CHAIN"
 msgid_plural "IDS_PL_SSE_CONDITIONS_COMPLETE_CHAIN"
@@ -164277,9 +165421,105 @@ msgid "IDS_PL_SSE_CONDITIONS_IS_CAMPAIGN_TASK_COMPLETED"
 msgid_plural "IDS_PL_SSE_CONDITIONS_IS_CAMPAIGN_TASK_COMPLETED"
 msgstr[0] "完成任意战役中的%(count)s个目标"
 
-msgid "IDS_PL_SSE_CONDITIONS_IS_LOOTBOX_OPEN"
-msgid_plural "IDS_PL_SSE_CONDITIONS_IS_LOOTBOX_OPEN"
-msgstr[0] "开启%(count)s个补给箱"
+msgid "IDS_PL_SSE_CONDITIONS_IS_CREW_RECEIVED_CONCRETE_MULTI"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_CREW_RECEIVED_CONCRETE_MULTI"
+msgstr[0] "获得列表中任意%(count)s名指挥官"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_CREW_RECEIVED_CONCRETE_SINGLE"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_CREW_RECEIVED_CONCRETE_SINGLE"
+msgstr[0] "获得%(count)s名指挥官："
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_CREW_RECEIVED_DEFAULT"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_CREW_RECEIVED_DEFAULT"
+msgstr[0] "获得%(count)s名任意指挥官"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_CREW_RECEIVED_RARITIES"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_CREW_RECEIVED_RARITIES"
+msgstr[0] "获得%(count)s名%(rarities)s指挥官"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_DECAL_RECEIVED_DEFAULT"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_DECAL_RECEIVED_DEFAULT"
+msgstr[0] "获得%(count)s个贴花"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_DECAL_RECEIVED_RARITIES"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_DECAL_RECEIVED_RARITIES"
+msgstr[0] "获得%(count)s个%(rarities)s贴花"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_ECOBOOST_RECEIVED_DEFAULT"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_ECOBOOST_RECEIVED_DEFAULT"
+msgstr[0] "获得%(count)s个任意经济加成"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_ECOBOOST_RECEIVED_RARITIES"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_ECOBOOST_RECEIVED_RARITIES"
+msgstr[0] "获得%(count)s个%(rarities)s经济加成"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_LOOTBOX_OPEN_CONCRETE_MULTI"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_LOOTBOX_OPEN_CONCRETE_MULTI"
+msgstr[0] "开启列表中的%(count)s个补给箱"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_LOOTBOX_OPEN_CONCRETE_SINGLE"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_LOOTBOX_OPEN_CONCRETE_SINGLE"
+msgstr[0] "打开%(count)s个补给箱"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_LOOTBOX_OPEN_DEFAULT"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_LOOTBOX_OPEN_DEFAULT"
+msgstr[0] "打开任意%(count)s个补给箱"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_LOOTBOX_OPEN_PREMIUM"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_LOOTBOX_OPEN_PREMIUM"
+msgstr[0] "打开%(count)s个加值补给箱"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_MODERNIZATION_RECEIVED_DEFAULT"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_MODERNIZATION_RECEIVED_DEFAULT"
+msgstr[0] "获得%(count)s个任意升级品"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_MODERNIZATION_RECEIVED_RARITIES"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_MODERNIZATION_RECEIVED_RARITIES"
+msgstr[0] "获得%(count)s个%(rarities)s升级品"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_PERMOFLAGE_RECEIVED_DEFAULT"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_PERMOFLAGE_RECEIVED_DEFAULT"
+msgstr[0] "获得%(count)s个任意永久涂装"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_PERMOFLAGE_RECEIVED_RARITIES"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_PERMOFLAGE_RECEIVED_RARITIES"
+msgstr[0] "获得%(count)s个%(rarities)s永久涂装"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_SHIP_EXPLORED_CONCRETE_MULTI"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_SHIP_EXPLORED_CONCRETE_MULTI"
+msgstr[0] "研发列表中的%(count)s艘战舰"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_SHIP_EXPLORED_DEFAULT"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_SHIP_EXPLORED_DEFAULT"
+msgstr[0] "研发%(count)s艘战舰"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_SHIP_EXPLORED_FILTERED"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_SHIP_EXPLORED_FILTERED"
+msgstr[0] "研发%(count)s艘%(nation)s%(level)s%(shipClass)s"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_SHIP_RECEIVED_CONCRETE_MULTI"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_SHIP_RECEIVED_CONCRETE_MULTI"
+msgstr[0] "获得列表中的%(count)s艘任意战舰"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_SHIP_RECEIVED_DEFAULT"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_SHIP_RECEIVED_DEFAULT"
+msgstr[0] "获得%(count)s艘特殊或加值战舰"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_SHIP_RECEIVED_FILTERED"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_SHIP_RECEIVED_FILTERED"
+msgstr[0] "获得%(count)s艘特殊或加值%(nation)s%(level)s%(shipClass)s"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_SIGNALS_RECEIVED_DEFAULT"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_SIGNALS_RECEIVED_DEFAULT"
+msgstr[0] "获得%(count)s个任意信号旗"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_SIGNALS_RECEIVED_RARITIES"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_SIGNALS_RECEIVED_RARITIES"
+msgstr[0] "获得%(count)s个%(rarities)s信号旗"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_SLOT_RECEIVED"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_SLOT_RECEIVED"
+msgstr[0] "获得%(count)s个空位"
 
 msgid "IDS_PL_SSE_CONDITIONS_IS_TASK_COMPLETED"
 msgid_plural "IDS_PL_SSE_CONDITIONS_IS_TASK_COMPLETED"
@@ -164300,6 +165540,14 @@ msgstr[0] "配件"
 msgid "IDS_PL_SSE_CONDITIONS_PVE_SECONDARY_TASKS"
 msgid_plural "IDS_PL_SSE_CONDITIONS_PVE_SECONDARY_TASKS"
 msgstr[0] "完成%(count)s个次要目标"
+
+msgid "IDS_PL_SSE_CONDITIONS_SIGNALS_USED_DEFAULT"
+msgid_plural "IDS_PL_SSE_CONDITIONS_SIGNALS_USED_DEFAULT"
+msgstr[0] "在战斗中使用%(count)s个任意信号旗"
+
+msgid "IDS_PL_SSE_CONDITIONS_SIGNALS_USED_RARITIES"
+msgid_plural "IDS_PL_SSE_CONDITIONS_SIGNALS_USED_RARITIES"
+msgstr[0] "在战斗中使用%(count)s个%(rarities)s信号旗"
 
 msgid "IDS_PL_SSE_CONDITIONS_SPOT_PLANES"
 msgid_plural "IDS_PL_SSE_CONDITIONS_SPOT_PLANES"
@@ -164332,6 +165580,66 @@ msgstr[0] "在%(count)s场战斗中，经验获取量排名第1"
 msgid "IDS_PL_SSE_CONDITIONS_WIN_IN_BATTLES"
 msgid_plural "IDS_PL_SSE_CONDITIONS_WIN_IN_BATTLES"
 msgstr[0] "赢得%(count)s场战斗"
+
+msgid "IDS_PL_SSE_RARITY_COMMON_ACC_FEM_INANIM"
+msgid_plural "IDS_PL_SSE_RARITY_COMMON_ACC_FEM_INANIM"
+msgstr[0] "普通"
+
+msgid "IDS_PL_SSE_RARITY_COMMON_ACC_MAS_ANIM"
+msgid_plural "IDS_PL_SSE_RARITY_COMMON_ACC_MAS_ANIM"
+msgstr[0] "普通"
+
+msgid "IDS_PL_SSE_RARITY_COMMON_ACC_MAS_INANIM"
+msgid_plural "IDS_PL_SSE_RARITY_COMMON_ACC_MAS_INANIM"
+msgstr[0] "普通"
+
+msgid "IDS_PL_SSE_RARITY_ELITE_ACC_FEM_INANIM"
+msgid_plural "IDS_PL_SSE_RARITY_ELITE_ACC_FEM_INANIM"
+msgstr[0] "精英"
+
+msgid "IDS_PL_SSE_RARITY_ELITE_ACC_MAS_ANIM"
+msgid_plural "IDS_PL_SSE_RARITY_ELITE_ACC_MAS_ANIM"
+msgstr[0] "精英"
+
+msgid "IDS_PL_SSE_RARITY_ELITE_ACC_MAS_INANIM"
+msgid_plural "IDS_PL_SSE_RARITY_ELITE_ACC_MAS_INANIM"
+msgstr[0] "精英"
+
+msgid "IDS_PL_SSE_RARITY_LEGENDARY_ACC_FEM_INANIM"
+msgid_plural "IDS_PL_SSE_RARITY_LEGENDARY_ACC_FEM_INANIM"
+msgstr[0] "传奇"
+
+msgid "IDS_PL_SSE_RARITY_LEGENDARY_ACC_MAS_ANIM"
+msgid_plural "IDS_PL_SSE_RARITY_LEGENDARY_ACC_MAS_ANIM"
+msgstr[0] "传奇"
+
+msgid "IDS_PL_SSE_RARITY_LEGENDARY_ACC_MAS_INANIM"
+msgid_plural "IDS_PL_SSE_RARITY_LEGENDARY_ACC_MAS_INANIM"
+msgstr[0] "传奇"
+
+msgid "IDS_PL_SSE_RARITY_RARE_ACC_FEM_INANIM"
+msgid_plural "IDS_PL_SSE_RARITY_RARE_ACC_FEM_INANIM"
+msgstr[0] "稀有"
+
+msgid "IDS_PL_SSE_RARITY_RARE_ACC_MAS_ANIM"
+msgid_plural "IDS_PL_SSE_RARITY_RARE_ACC_MAS_ANIM"
+msgstr[0] "稀有"
+
+msgid "IDS_PL_SSE_RARITY_RARE_ACC_MAS_INANIM"
+msgid_plural "IDS_PL_SSE_RARITY_RARE_ACC_MAS_INANIM"
+msgstr[0] "稀有"
+
+msgid "IDS_PL_SSE_RARITY_UNCOMMON_ACC_FEM_INANIM"
+msgid_plural "IDS_PL_SSE_RARITY_UNCOMMON_ACC_FEM_INANIM"
+msgstr[0] "特殊"
+
+msgid "IDS_PL_SSE_RARITY_UNCOMMON_ACC_MAS_ANIM"
+msgid_plural "IDS_PL_SSE_RARITY_UNCOMMON_ACC_MAS_ANIM"
+msgstr[0] "特殊"
+
+msgid "IDS_PL_SSE_RARITY_UNCOMMON_ACC_MAS_INANIM"
+msgid_plural "IDS_PL_SSE_RARITY_UNCOMMON_ACC_MAS_INANIM"
+msgstr[0] "特殊"
 
 msgid "IDS_PL_SUBMARINE_CLASS"
 msgid_plural "IDS_PL_SUBMARINE_CLASS"
