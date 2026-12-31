@@ -1,0 +1,63 @@
+name: Notify LocalizedMir Metadata
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "Localizations/latest/global.mo"
+      - "Localizations/latest/version.info"
+      - "BuiltInMods/LKExperienceEnhancement.zip"
+  workflow_dispatch:
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - name: Dispatch LocalizedMir/metadata incremental sync
+        env:
+          DISPATCH_TOKEN: ${{ secrets.METADATA_DISPATCH_TOKEN }}
+          REPO: ${{ github.repository }}
+          SHA: ${{ github.sha }}
+          EVENT_NAME: ${{ github.event_name }}
+          PRODUCT: "mir_korabley"
+          MK_LANG: "zh_CN"
+          MK_CHANNEL: "production"
+        run: |
+          if [ -z "$DISPATCH_TOKEN" ]; then
+            echo "METADATA_DISPATCH_TOKEN is not configured; skipping dispatch."
+            exit 0
+          fi
+
+          python3 - <<'PY'
+          import json, os, urllib.request
+
+          client_payload = {
+              "product": os.environ["PRODUCT"],
+              "language": os.environ["MK_LANG"],
+              "channel": os.environ["MK_CHANNEL"],
+              "source": f"{os.environ['REPO']}@{os.environ['SHA'][:7]}",
+              "reason": os.environ["EVENT_NAME"],
+          }
+
+          body = json.dumps(
+              {
+                  "event_type": "upstream-l10n-updated",
+                  "client_payload": client_payload,
+              }
+          ).encode("utf-8")
+
+          req = urllib.request.Request(
+              "https://api.github.com/repos/LocalizedMir/metadata/dispatches",
+              data=body,
+              headers={
+                  "Accept": "application/vnd.github+json",
+                  "Authorization": f"Bearer {os.environ['DISPATCH_TOKEN']}",
+                  "X-GitHub-Api-Version": "2022-11-28",
+                  "Content-Type": "application/json",
+              },
+              method="POST",
+          )
+          with urllib.request.urlopen(req, timeout=20) as resp:
+              print(f"Dispatched {client_payload} -> HTTP {resp.status}")
+          PY
